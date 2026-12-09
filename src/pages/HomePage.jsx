@@ -68,7 +68,7 @@ export default function HomePage() {
 
   const waLink = contact.whatsappNumber 
     ? `https://wa.me/${contact.whatsappNumber}?text=Halo%20Bu%20Riska%20Puspita,%20saya%20tertarik%20berdiskusi%20dan%20berkolaborasi` 
-    : 'https://wa.me/6281234567890';
+    : 'https://wa.me/6282215009626';
 
   return (
     <div className="min-h-screen bg-[#F4F4F5]">

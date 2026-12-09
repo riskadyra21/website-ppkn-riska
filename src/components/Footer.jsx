@@ -71,7 +71,7 @@ export default function Footer() {
             <div className="space-y-2 text-xs text-slate-400">
               <p className="flex items-center gap-2">
                 <MessageCircle className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                <span>WA: {contact.whatsappDisplay || '+62 812-3456-7890'}</span>
+                <span>WA: {contact.whatsappDisplay || '+62 822-1500-9626'}</span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-gold-400 shrink-0" />

@@ -26,7 +26,7 @@ export const teacherProfile = {
     youtube: "https://youtube.com",
     tiktok: "https://tiktok.com",
     email: "riska.puspita.ppkn@gmail.com",
-    whatsapp: "https://wa.me/6281234567890"
+    whatsapp: "https://wa.me/6282215009626"
   }
 };
 
@@ -789,8 +789,8 @@ export const defaultPageSettings = {
   contact: {
     title: "Hubungi & Konsultasi Bersama Bu Riska",
     subtitle: "Punya pertanyaan seputar materi PPKn, modul kurikulum merdeka, atau kerja sama pelatihan guru? Silakan hubungi melalui saluran komunikasi resmi berikut.",
-    whatsappNumber: "6281234567890",
-    whatsappDisplay: "+62 812-3456-7890",
+    whatsappNumber: "6282215009626",
+    whatsappDisplay: "+62 822-1500-9626",
     whatsappNote: "Respon cepat pada hari kerja (Senin - Jumat: 08.00 - 16.00 WIB)",
     email: "riska.puspita.ppkn@gmail.com",
     instagramUrl: "https://instagram.com",

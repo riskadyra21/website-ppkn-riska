@@ -87,7 +87,7 @@ export default function ContactPage() {
     }
   };
 
-  const cleanWaNumber = (contact.whatsappNumber || '6281234567890').replace(/[^0-9]/g, '');
+  const cleanWaNumber = (contact.whatsappNumber || '6282215009626').replace(/[^0-9]/g, '');
 
   return (
     <div className="pt-24 pb-20 bg-surface-ground min-h-screen">
@@ -148,7 +148,7 @@ export default function ContactPage() {
                     </span>
                   </div>
                   <p className="text-xs font-semibold text-slate-700 mt-0.5">
-                    {contact.whatsappDisplay || '+62 812-3456-7890'}
+                    {contact.whatsappDisplay || '+62 822-1500-9626'}
                   </p>
                   <p className="text-[11px] text-slate-400 mt-0.5">
                     {contact.whatsappNote || 'Hari kerja: 08.00 - 16.00 WIB'}

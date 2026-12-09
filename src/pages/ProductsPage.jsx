@@ -24,7 +24,7 @@ export default function ProductsPage() {
   const [activeProductModal, setActiveProductModal] = useState(null);
 
   const pageSettings = getStoredPageSettings();
-  const waNumber = pageSettings.contact?.whatsappNumber || '6281234567890';
+  const waNumber = pageSettings.contact?.whatsappNumber || '6282215009626';
 
   const categories = ['all', 'Modul Ajar', 'E-Book Guru', 'Media Presentasi', 'Proyek P5'];
 
