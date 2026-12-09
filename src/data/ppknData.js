@@ -1002,7 +1002,7 @@ export const defaultDigitalProducts = [
     badge: "Teruji di Kelas",
     thumbnailText: "PIRAMIDA CUP",
     color: "from-sky-600 to-cyan-700",
-    image: "https://cdn.lynkid.my.id/products/04-11-2026/1793616350316_7612759.webp",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793616350316_7612759.webp",
     buyUrl: "https://lynk.id/riskapuspita/erl10x4r05qq",
     description: "Game review lembaga penegak hukum: susun cup plastik jadi piramida setelah menjawab soal. File digital 21 halaman siap print, tanpa proyektor dan HP murid.",
     features: [
@@ -1021,7 +1021,7 @@ export const defaultDigitalProducts = [
     badge: "Teruji di Kelas",
     thumbnailText: "CIVIC ARENA KELAS 7",
     color: "from-emerald-600 to-green-700",
-    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452270554_2527383.webp",
+    image: "https://cdn.lynkid.my.id/products/31-10-2026/1793452270296_2119506.webp",
     buyUrl: "https://lynk.id/riskapuspita/dl6pgl8zdn5g",
     description: "Board game macam-macam norma Pendidikan Pancasila Kelas 7: lintasan 40 kotak dan kartu soal. File digital siap print.",
     features: [
@@ -1040,7 +1040,7 @@ export const defaultDigitalProducts = [
     badge: "Teruji di Kelas",
     thumbnailText: "CIVIC ARENA KELAS 8",
     color: "from-blue-600 to-sky-700",
-    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452009727_1608530.webp",
+    image: "https://cdn.lynkid.my.id/products/31-10-2026/1793452009455_4891934.webp",
     buyUrl: "https://lynk.id/riskapuspita/q4red4qkwwm6",
     description: "Board game tata urutan perundang-undangan Pendidikan Pancasila Kelas 8: lintasan 40 kotak dan kartu soal bergambar. File digital siap print.",
     features: [
@@ -1059,7 +1059,7 @@ export const defaultDigitalProducts = [
     badge: "Teruji di Kelas",
     thumbnailText: "CIVIC ARENA KELAS 9",
     color: "from-rose-600 to-red-700",
-    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793451577836_1314202.webp",
+    image: "https://cdn.lynkid.my.id/products/31-10-2026/1793451577605_8593218.webp",
     buyUrl: "https://lynk.id/riskapuspita/zo7q0zq9o276",
     description: "Board game kemerdekaan berpendapat Pendidikan Pancasila Kelas 9: lintasan 40 kotak dan kartu soal bergambar. Murid tetap duduk di tempat; file digital siap print.",
     features: [
@@ -1078,7 +1078,7 @@ export const defaultDigitalProducts = [
     badge: "Hemat",
     thumbnailText: "BUNDEL CIVIC ARENA",
     color: "from-amber-500 to-yellow-600",
-    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452566267_8601676.webp",
+    image: "https://cdn.lynkid.my.id/products/31-10-2026/1793452566267_8601676.webp",
     buyUrl: "https://lynk.id/riskapuspita/11vj015mgr11",
     description: "Bundel 3 game Civic Arena (Macam-macam Norma, Tata Urutan Perundang-undangan, dan SPEAK UP!): file digital siap print untuk Kelas 7, 8, dan 9.",
     features: [
@@ -1097,7 +1097,7 @@ export const defaultDigitalProducts = [
     badge: "Pre-Order",
     thumbnailText: "PO BOARD GAME",
     color: "from-slate-700 to-slate-900",
-    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793453459974_9001300.webp",
+    image: "https://cdn.lynkid.my.id/products/31-10-2026/1793453459974_9001300.webp",
     buyUrl: "https://lynk.id/riskapuspita/d3yxm3xeq36g",
     description: "Pesan board game custom untuk semua mapel: pembeli menentukan mapel, kelas, dan materi; dibuatkan board game PDF siap print (estimasi maks 14 hari). File dikirim setelah pembeli mengonfirmasi detail pesanan.",
     features: [
