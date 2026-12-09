@@ -1,0 +1,19 @@
+# Wrangler — Worker API Ruang PPKn Interaktif
+# Deploy dari folder cloudflare/:  npx wrangler deploy
+# (Jalankan sekali: npx wrangler login — di perangkat yang sudah login Cloudflare.)
+#
+# Secret admin (JANGAN tulis nilainya di file ini atau di repo!):
+#   npx wrangler secret put ADMIN_TOKEN
+#   -> isi dengan token acak panjang, mis. hasil `openssl rand -hex 32`.
+# Token yang sama dimasukkan admin sekali saja lewat UI admin website
+# (disimpan di localStorage browser admin sebagai `d1_admin_token`).
+
+name = "ruang-ppkn-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Database D1 website-ppkn-riska (dibuat 9 Des 2026, akun Riska.dyra21@gmail.com)
+[[d1_databases]]
+binding = "DB"
+database_name = "website-ppkn-riska"
+database_id = "212d9081-8fdc-4a28-9113-79737d9af030"
