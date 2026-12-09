@@ -18,30 +18,34 @@ export default function DigitalProductsManagerTab({ products, onUpdateProducts }
 
   const [form, setForm] = useState({
     title: '',
-    category: 'Modul Ajar',
+    category: 'Board Game',
     price: 35000,
     originalPrice: 70000,
     badge: 'Best Seller',
     description: '',
     feature1: '',
     feature2: '',
-    feature3: ''
+    feature3: '',
+    imageUrl: '',
+    buyUrl: ''
   });
 
-  const categories = ['Modul Ajar', 'E-Book Guru', 'Media Presentasi', 'Proyek P5', 'Template Canva'];
+  const categories = ['Board Game', 'Kartu Permainan', 'Aplikasi Web', 'Game Kelas', 'Pre-Order', 'Dokumen Digital', 'Bundel', 'Modul Ajar', 'E-Book Guru', 'Media Presentasi', 'Proyek P5', 'Template Canva'];
 
   const openAdd = () => {
     setEditingId(null);
     setForm({
       title: '',
-      category: 'Modul Ajar',
+      category: 'Board Game',
       price: 35000,
       originalPrice: 70000,
       badge: 'Best Seller',
       description: '',
       feature1: 'File Microsoft Word (.docx) 100% siap diedit',
       feature2: 'Sesuai Capaian Pembelajaran Kurikulum Merdeka',
-      feature3: 'Dilengkapi Instrumen Asesmen & Rubrik Nilai'
+      feature3: 'Dilengkapi Instrumen Asesmen & Rubrik Nilai',
+      imageUrl: '',
+      buyUrl: ''
     });
     setIsModalOpen(true);
   };
@@ -52,12 +56,14 @@ export default function DigitalProductsManagerTab({ products, onUpdateProducts }
       title: item.title,
       category: item.category,
       price: item.price,
-      originalPrice: item.originalPrice || item.price * 2,
+      originalPrice: item.originalPrice ?? '',
       badge: item.badge || '',
       description: item.description,
       feature1: item.features?.[0] || '',
       feature2: item.features?.[1] || '',
-      feature3: item.features?.[2] || ''
+      feature3: item.features?.[2] || '',
+      imageUrl: item.image || '',
+      buyUrl: item.buyUrl || ''
     });
     setIsModalOpen(true);
   };
@@ -76,6 +82,8 @@ export default function DigitalProductsManagerTab({ products, onUpdateProducts }
       salesCount: 150,
       badge: form.badge.trim(),
       description: form.description.trim() || 'Paket produk digital resmi untuk mempermudah kegiatan belajar mengajar.',
+      image: form.imageUrl.trim() || null,
+      buyUrl: form.buyUrl.trim() || null,
       features: [form.feature1, form.feature2, form.feature3].filter(f => Boolean(f?.trim()))
     };
 
@@ -264,6 +272,28 @@ export default function DigitalProductsManagerTab({ products, onUpdateProducts }
                   onChange={(e) => setForm({ ...form, description: e.target.value })}
                   placeholder="Jelaskan isi paket digital ini..."
                   className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-medium resize-none"
+                />
+              </div>
+
+              <div className="space-y-1">
+                <label className="text-xs font-bold text-slate-700">URL Gambar Produk (opsional)</label>
+                <input
+                  type="url"
+                  value={form.imageUrl}
+                  onChange={(e) => setForm({ ...form, imageUrl: e.target.value })}
+                  placeholder="https://... (gambar cover produk)"
+                  className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-medium"
+                />
+              </div>
+
+              <div className="space-y-1">
+                <label className="text-xs font-bold text-slate-700">Link Beli / Lynk.id (opsional)</label>
+                <input
+                  type="url"
+                  value={form.buyUrl}
+                  onChange={(e) => setForm({ ...form, buyUrl: e.target.value })}
+                  placeholder="https://lynk.id/riskapuspita/..."
+                  className="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs font-medium"
                 />
               </div>
 

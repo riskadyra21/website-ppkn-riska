@@ -17,6 +17,29 @@ import {
 } from 'lucide-react';
 import { getStoredDigitalProducts, getStoredPageSettings } from '../data/ppknData';
 
+function ProductCover({ product }) {
+  const [imgError, setImgError] = useState(false);
+  const showImage = Boolean(product.image) && !imgError;
+  return (
+    <div className={`relative h-48 sm:h-56 overflow-hidden bg-gradient-to-br ${product.color || 'from-slate-700 to-slate-900'}`}>
+      <div className="absolute inset-0 flex items-center justify-center p-6">
+        <span className="text-white text-lg sm:text-xl font-black text-center leading-tight drop-shadow">
+          {product.thumbnailText || product.title}
+        </span>
+      </div>
+      {showImage && (
+        <img
+          src={product.image}
+          alt={product.title}
+          loading="lazy"
+          onError={() => setImgError(true)}
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+      )}
+    </div>
+  );
+}
+
 export default function ProductsPage() {
   const [productsList] = useState(() => getStoredDigitalProducts());
   const [selectedCategory, setSelectedCategory] = useState('all');
@@ -26,7 +49,7 @@ export default function ProductsPage() {
   const pageSettings = getStoredPageSettings();
   const waNumber = pageSettings.contact?.whatsappNumber || '6282215009626';
 
-  const categories = ['all', 'Modul Ajar', 'E-Book Guru', 'Media Presentasi', 'Proyek P5'];
+  const categories = ['all', 'Board Game', 'Kartu Permainan', 'Aplikasi Web', 'Game Kelas', 'Pre-Order', 'Dokumen Digital', 'Bundel'];
 
   const filteredProducts = productsList.filter(item => {
     const matchCategory = selectedCategory === 'all' || item.category === selectedCategory;
@@ -65,13 +88,13 @@ export default function ProductsPage() {
 
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> Akses File Instan via WhatsApp & Email
+                <Check className="w-4 h-4 text-emerald-400" /> Beli via Lynk.id, file dikirim otomatis
               </span>
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> Format Word/Canva 100% Siap Diedit
+                <Check className="w-4 h-4 text-emerald-400" /> Siap print, tanpa proyektor & HP murid
               </span>
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> Sesuai Kurikulum Merdeka Terbaru
+                <Check className="w-4 h-4 text-emerald-400" /> Teruji di kelas, semua mapel
               </span>
             </div>
           </div>
@@ -90,7 +113,7 @@ export default function ProductsPage() {
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Cari produk digital, contoh: Modul Ajar, Canva, P5..."
+              placeholder="Cari produk digital, contoh: GRAB IT!, Domino, Board Game..."
               className="w-full pl-10 pr-4 py-2.5 bg-slate-50 border border-slate-200 rounded-2xl text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white"
             />
           </div>
@@ -121,6 +144,7 @@ export default function ProductsPage() {
               key={product.id}
               className="bg-white rounded-3xl border border-slate-200 shadow-soft-sm hover:shadow-soft-lg hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden group"
             >
+              <ProductCover product={product} />
               
               <div className="p-6 sm:p-8 space-y-5">
                 
@@ -144,22 +168,30 @@ export default function ProductsPage() {
                     {product.title}
                   </h3>
                   <p className="text-xs text-slate-500 mt-1">
-                    Karya Eksklusif: <strong className="text-slate-700">{pageSettings.general?.teacherName || 'Riska Puspita, S.Pd.'}</strong>
+                    Karya Eksklusif: <strong className="text-slate-700">{product.author || pageSettings.general?.teacherName || 'Riska Puspita, S.Pd.'}</strong>
                   </p>
                 </div>
 
-                {/* Rating & Sales */}
-                <div className="flex items-center justify-between text-xs pt-1 border-t border-slate-100">
-                  <div className="flex items-center gap-1 text-gold-500 font-bold">
-                    <Star className="w-4 h-4 fill-gold-400" />
-                    <span>{product.rating}</span>
-                    <span className="text-slate-400 font-normal">(Terverifikasi Guru)</span>
-                  </div>
+                {/* Rating & Sales — hanya tampil bila datanya ada */}
+                {(product.rating || product.salesCount) && (
+                  <div className="flex items-center justify-between text-xs pt-1 border-t border-slate-100">
+                    {product.rating ? (
+                      <div className="flex items-center gap-1 text-gold-500 font-bold">
+                        <Star className="w-4 h-4 fill-gold-400" />
+                        <span>{product.rating}</span>
+                        <span className="text-slate-400 font-normal">(Terverifikasi Guru)</span>
+                      </div>
+                    ) : (
+                      <span />
+                    )}
 
-                  <span className="text-slate-500 font-semibold text-xs">
-                    🔥 {product.salesCount || 350}+ Terjual
-                  </span>
-                </div>
+                    {product.salesCount ? (
+                      <span className="text-slate-500 font-semibold text-xs">
+                        🔥 {product.salesCount}+ Terjual
+                      </span>
+                    ) : null}
+                  </div>
+                )}
 
                 {/* Price Display */}
                 <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-200/80 flex items-baseline gap-2">
@@ -171,9 +203,11 @@ export default function ProductsPage() {
                       Rp {product.originalPrice.toLocaleString('id-ID')}
                     </span>
                   )}
-                  <span className="ml-auto text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md">
-                    Hemat {Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)}%
-                  </span>
+                  {product.originalPrice && product.originalPrice > product.price && (
+                    <span className="ml-auto text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md">
+                      Hemat {Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)}%
+                    </span>
+                  )}
                 </div>
 
                 {/* Description */}
@@ -194,25 +228,50 @@ export default function ProductsPage() {
 
               </div>
 
-              {/* Action Buttons */}
-              <div className="p-6 pt-3 border-t border-slate-100 bg-slate-50/50 flex flex-col sm:flex-row items-center gap-2.5">
-                <button
-                  onClick={() => setActiveProductModal(product)}
-                  className="w-full sm:flex-1 py-3 px-4 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 text-xs font-bold border border-slate-200 transition-all flex items-center justify-center gap-1.5 shadow-soft-sm"
-                >
-                  <Eye className="w-3.5 h-3.5 text-slate-500" />
-                  <span>Detail & Pratinjau</span>
-                </button>
+              {/* Action Buttons — beli utama via Lynk.id, WhatsApp sebagai opsi kedua */}
+              <div className="p-6 pt-3 border-t border-slate-100 bg-slate-50/50 flex flex-col gap-2">
+                <div className="flex flex-col sm:flex-row items-center gap-2.5">
+                  <button
+                    onClick={() => setActiveProductModal(product)}
+                    className="w-full sm:flex-1 py-3 px-4 rounded-2xl bg-white hover:bg-slate-100 text-slate-800 text-xs font-bold border border-slate-200 transition-all flex items-center justify-center gap-1.5 shadow-soft-sm"
+                  >
+                    <Eye className="w-3.5 h-3.5 text-slate-500" />
+                    <span>Detail & Pratinjau</span>
+                  </button>
 
-                <a
-                  href={generateWhatsappOrderUrl(product)}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-full sm:flex-1 py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black transition-all flex items-center justify-center gap-2 shadow-soft hover:shadow-glow-gold"
-                >
-                  <MessageCircle className="w-4 h-4 fill-white" />
-                  <span>Dapatkan via WhatsApp</span>
-                </a>
+                  {product.buyUrl ? (
+                    <a
+                      href={product.buyUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="w-full sm:flex-1 py-3 px-4 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-black transition-all flex items-center justify-center gap-2 shadow-soft hover:shadow-glow-gold"
+                    >
+                      <ShoppingBag className="w-4 h-4" />
+                      <span>Beli di Lynk.id</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </a>
+                  ) : (
+                    <a
+                      href={generateWhatsappOrderUrl(product)}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="w-full sm:flex-1 py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black transition-all flex items-center justify-center gap-2 shadow-soft hover:shadow-glow-gold"
+                    >
+                      <MessageCircle className="w-4 h-4 fill-white" />
+                      <span>Dapatkan via WhatsApp</span>
+                    </a>
+                  )}
+                </div>
+                {product.buyUrl && (
+                  <a
+                    href={generateWhatsappOrderUrl(product)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[11px] font-semibold text-slate-500 hover:text-emerald-700 text-center"
+                  >
+                    atau tanya & pesan via WhatsApp
+                  </a>
+                )}
               </div>
 
             </div>
@@ -226,6 +285,17 @@ export default function ProductsPage() {
         <div className="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn">
           <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-xl w-full shadow-soft-lg space-y-5 border border-slate-200 max-h-[90vh] overflow-y-auto">
             
+            {activeProductModal.image && (
+              <div className="rounded-2xl overflow-hidden -mt-1">
+                <img
+                  src={activeProductModal.image}
+                  alt={activeProductModal.title}
+                  className="w-full h-52 object-cover"
+                  onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                />
+              </div>
+            )}
+
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <span className="text-xs font-bold px-3 py-1 rounded-full bg-gold-100 text-gold-950">
                 {activeProductModal.category}
@@ -279,16 +349,40 @@ export default function ProductsPage() {
               >
                 Tutup
               </button>
-              <a
-                href={generateWhatsappOrderUrl(activeProductModal)}
-                target="_blank"
-                rel="noreferrer"
-                className="flex-1 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-soft"
-              >
-                <MessageCircle className="w-4 h-4 fill-white" />
-                <span>Pesan Sekarang via WA</span>
-              </a>
+              {activeProductModal.buyUrl ? (
+                <a
+                  href={activeProductModal.buyUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex-1 py-3 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-soft"
+                >
+                  <ShoppingBag className="w-4 h-4" />
+                  <span>Beli di Lynk.id</span>
+                </a>
+              ) : (
+                <a
+                  href={generateWhatsappOrderUrl(activeProductModal)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex-1 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shadow-soft"
+                >
+                  <MessageCircle className="w-4 h-4 fill-white" />
+                  <span>Pesan Sekarang via WA</span>
+                </a>
+              )}
             </div>
+            {activeProductModal.buyUrl && (
+              <p className="text-center text-[11px] font-semibold text-slate-500">
+                <a
+                  href={generateWhatsappOrderUrl(activeProductModal)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-emerald-700"
+                >
+                  atau pesan via WhatsApp
+                </a>
+              </p>
+            )}
 
           </div>
         </div>
