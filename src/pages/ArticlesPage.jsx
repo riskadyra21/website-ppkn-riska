@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { 
   BookOpen, 
@@ -16,8 +16,15 @@ import {
 import { getStoredArticles, getStoredProfile } from '../data/ppknData';
 
 export default function ArticlesPage() {
-  const allArticles = getStoredArticles();
+  const [allArticles, setAllArticles] = useState(() => getStoredArticles());
   const teacher = getStoredProfile();
+
+  // Perbarui daftar saat sync D1 latar selesai (event 'articles-updated')
+  useEffect(() => {
+    const refresh = () => setAllArticles(getStoredArticles());
+    window.addEventListener('articles-updated', refresh);
+    return () => window.removeEventListener('articles-updated', refresh);
+  }, []);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('all');
 

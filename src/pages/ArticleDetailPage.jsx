@@ -136,8 +136,15 @@ function renderMarkdownContent(content) {
 export default function ArticleDetailPage() {
   const { slug } = useParams();
   const navigate = useNavigate();
-  const allArticles = getStoredArticles();
+  const [allArticles, setAllArticles] = useState(() => getStoredArticles());
   const teacher = getStoredProfile();
+
+  // Perbarui daftar saat sync D1 latar selesai (event 'articles-updated')
+  useEffect(() => {
+    const refresh = () => setAllArticles(getStoredArticles());
+    window.addEventListener('articles-updated', refresh);
+    return () => window.removeEventListener('articles-updated', refresh);
+  }, []);
   const pageSettings = getStoredPageSettings();
   const [copiedLink, setCopiedLink] = useState(false);
 

@@ -56,7 +56,15 @@ export default function HomePage() {
   const [teacher, setTeacher] = useState(() => getStoredProfile());
   const pageSettings = getStoredPageSettings();
   const contact = pageSettings.contact || {};
-  const articles = getStoredArticles().slice(0, 3);
+  const [allArticles, setAllArticles] = useState(() => getStoredArticles());
+  const articles = allArticles.slice(0, 3);
+
+  // Perbarui daftar saat sync D1 latar selesai (event 'articles-updated')
+  useEffect(() => {
+    const refresh = () => setAllArticles(getStoredArticles());
+    window.addEventListener('articles-updated', refresh);
+    return () => window.removeEventListener('articles-updated', refresh);
+  }, []);
 
   useEffect(() => {
     const handleProfileUpdate = () => {
