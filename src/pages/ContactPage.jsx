@@ -162,7 +162,7 @@ export default function ContactPage() {
 
             {/* Email Card */}
             <a
-              href={`mailto:${contact.email || 'riska.puspita.ppkn@gmail.com'}`}
+              href={`mailto:${contact.email || 'riska.dyra21@gmail.com'}`}
               className="p-5 rounded-3xl bg-white border border-slate-200 shadow-soft-sm hover:shadow-soft hover:border-slate-300 transition-all flex items-center justify-between group"
             >
               <div className="flex items-center gap-4">
@@ -172,7 +172,7 @@ export default function ContactPage() {
                 <div>
                   <h4 className="text-base font-extrabold text-slate-900">Surat Elektronik (Email)</h4>
                   <p className="text-xs font-semibold text-slate-700 mt-0.5">
-                    {contact.email || 'riska.puspita.ppkn@gmail.com'}
+                    {contact.email || 'riska.dyra21@gmail.com'}
                   </p>
                   <p className="text-[11px] text-slate-400 mt-0.5">
                     Untuk urusan kemitraan, undangan narasumber, atau kedinasan
@@ -191,7 +191,7 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {/* YouTube */}
                 <a
-                  href={contact.youtubeUrl || 'https://youtube.com'}
+                  href={contact.youtubeUrl || 'https://www.youtube.com/@riska.puspita21'}
                   target="_blank"
                   rel="noreferrer"
                   className="p-3.5 rounded-2xl bg-red-50 hover:bg-red-100/80 border border-red-200 text-red-700 text-xs font-bold flex flex-col items-center justify-center gap-2 transition-all text-center"
@@ -204,7 +204,7 @@ export default function ContactPage() {
 
                 {/* Instagram */}
                 <a
-                  href={contact.instagramUrl || 'https://instagram.com'}
+                  href={contact.instagramUrl || 'https://www.instagram.com/buriskapkn'}
                   target="_blank"
                   rel="noreferrer"
                   className="p-3.5 rounded-2xl bg-pink-50 hover:bg-pink-100/80 border border-pink-200 text-pink-800 text-xs font-bold flex flex-col items-center justify-center gap-2 transition-all text-center"
@@ -217,7 +217,7 @@ export default function ContactPage() {
 
                 {/* TikTok */}
                 <a
-                  href={contact.tiktokUrl || 'https://tiktok.com'}
+                  href={contact.tiktokUrl || 'https://www.tiktok.com/@riska.puspita'}
                   target="_blank"
                   rel="noreferrer"
                   className="p-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-900 text-xs font-bold flex flex-col items-center justify-center gap-2 transition-all text-center"
@@ -233,7 +233,7 @@ export default function ContactPage() {
             {/* School / Location Badge */}
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-3 text-xs text-slate-600">
               <MapPin className="w-5 h-5 text-patriot-600 shrink-0" />
-              <span>Lokasi Pengabdian: <strong>{contact.location || 'SMP Negeri Indonesia, Jawa Barat'}</strong></span>
+              <span>Lokasi Pengabdian: <strong>{contact.location || 'SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat'}</strong></span>
             </div>
 
           </div>

@@ -143,7 +143,7 @@ export default function ProfilePage() {
               <span>Kredensial Profesional</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-              Sertifikasi & Rekam Prestasi
+              Peran & Rekam Prestasi
             </h3>
 
             <div className="space-y-3">

@@ -202,7 +202,7 @@ export default function ArticleDetailPage() {
         "jobTitle": "Guru Mata Pelajaran PPKn SMP",
         "worksFor": {
           "@type": "Organization",
-          "name": teacher.school || "SMP Negeri Indonesia"
+          "name": teacher.school || "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi"
         }
       },
       "publisher": {

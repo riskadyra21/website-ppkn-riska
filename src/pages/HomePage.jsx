@@ -193,7 +193,7 @@ export default function HomePage() {
 
             {/* Instagram Pill */}
             <a
-              href={contact.instagramUrl || "https://instagram.com"}
+              href={contact.instagramUrl || "https://www.instagram.com/buriskapkn"}
               target="_blank"
               rel="noreferrer"
               className="py-3 px-4 rounded-full bg-white border-2 border-slate-900 text-slate-900 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm hover:bg-slate-950 hover:text-white transition-all group"
@@ -205,7 +205,7 @@ export default function HomePage() {
 
             {/* YouTube Pill */}
             <a
-              href={contact.youtubeUrl || "https://youtube.com"}
+              href={contact.youtubeUrl || "https://www.youtube.com/@riska.puspita21"}
               target="_blank"
               rel="noreferrer"
               className="py-3 px-4 rounded-full bg-white border-2 border-slate-900 text-slate-900 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm hover:bg-slate-950 hover:text-white transition-all group"
@@ -217,7 +217,7 @@ export default function HomePage() {
 
             {/* TikTok Pill */}
             <a
-              href={contact.tiktokUrl || "https://tiktok.com"}
+              href={contact.tiktokUrl || "https://www.tiktok.com/@riska.puspita"}
               target="_blank"
               rel="noreferrer"
               className="py-3 px-4 rounded-full bg-white border-2 border-slate-900 text-slate-900 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm hover:bg-slate-950 hover:text-white transition-all group"
@@ -257,7 +257,7 @@ export default function HomePage() {
 
               <div className="pt-8 relative z-10">
                 <a
-                  href={contact.youtubeUrl || "https://youtube.com"}
+                  href={contact.youtubeUrl || "https://www.youtube.com/@riska.puspita21"}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-black text-xs sm:text-sm shadow-lg transition-transform hover:scale-[1.02]"
@@ -413,7 +413,7 @@ export default function HomePage() {
                     {teacher.name || "Riska Puspita, S.Pd."}
                   </h3>
                   <p className="text-xs text-slate-400 leading-relaxed">
-                    {teacher.school || "SMP Negeri Indonesia"} • Penggerak Profil Pelajar Pancasila & Media Ajar Kontekstual
+                    {teacher.school || "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi"} • Penggerak Profil Pelajar Pancasila & Media Ajar Kontekstual
                   </p>
                 </div>
 

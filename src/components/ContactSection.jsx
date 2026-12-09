@@ -240,7 +240,7 @@ export default function ContactSection() {
                 </a>
 
                 <a
-                  href="mailto:riska.puspita.ppkn@gmail.com"
+                  href="mailto:riska.dyra21@gmail.com"
                   className="p-3.5 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-800 font-bold text-xs sm:text-sm flex items-center justify-between transition-all group"
                 >
                   <div className="flex items-center gap-3">

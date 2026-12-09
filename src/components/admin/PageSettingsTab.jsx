@@ -221,7 +221,7 @@ export default function PageSettingsTab({ onSettingsUpdated }) {
                   required
                   value={settings.contact?.email || ''}
                   onChange={(e) => updateSection('contact', 'email', e.target.value)}
-                  placeholder="riska.puspita.ppkn@gmail.com"
+                  placeholder="riska.dyra21@gmail.com"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-medium"
                 />
               </div>
@@ -236,7 +236,7 @@ export default function PageSettingsTab({ onSettingsUpdated }) {
                   type="text"
                   value={settings.contact?.location || ''}
                   onChange={(e) => updateSection('contact', 'location', e.target.value)}
-                  placeholder="SMP Negeri Indonesia, Jawa Barat"
+                  placeholder="SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-medium"
                 />
               </div>

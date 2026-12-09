@@ -630,10 +630,9 @@ export const portfolioData = {
     }
   ],
   certificates: [
-    "Sertifikat Pendidik Profesional Kemendikbudristek",
-    "Pelatihan Fasilitator Pembelajaran Mendalam Kurikulum Merdeka",
-    "Penghargaan Guru Inovator Konten Edukasi Interaktif Tingkat Kabupaten",
-    "Bimtek Guru PPKn Penggerak Penguatan Karakter Profil Pelajar Pancasila"
+    "Fasilitator Pembelajaran Mendalam Kabupaten Bekasi (2025)",
+    "Pengurus MGMP Pendidikan Pancasila Kabupaten Bekasi, Bidang Kurikulum & Asesmen (2026–2030)",
+    "Sahabat Teknologi Jawa Barat 2024"
   ]
 };
 
@@ -1205,11 +1204,11 @@ export const defaultPageSettings = {
     whatsappNumber: "6282215009626",
     whatsappDisplay: "+62 822-1500-9626",
     whatsappNote: "Respon cepat pada hari kerja (Senin - Jumat: 08.00 - 16.00 WIB)",
-    email: "riska.puspita.ppkn@gmail.com",
-    instagramUrl: "https://instagram.com",
-    youtubeUrl: "https://youtube.com",
-    tiktokUrl: "https://tiktok.com",
-    location: "SMP Negeri Indonesia, Jawa Barat"
+    email: "riska.dyra21@gmail.com",
+    instagramUrl: "https://www.instagram.com/buriskapkn",
+    youtubeUrl: "https://www.youtube.com/@riska.puspita21",
+    tiktokUrl: "https://www.tiktok.com/@riska.puspita",
+    location: "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat"
   },
   bankSoal: {
     heroTitle: "Katalog Bank Soal PPKn SMP (100% Gratis)",

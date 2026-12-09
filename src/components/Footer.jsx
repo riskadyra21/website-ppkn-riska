@@ -75,11 +75,11 @@ export default function Footer() {
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-gold-400 shrink-0" />
-                <span className="truncate">{contact.email || 'riska.puspita.ppkn@gmail.com'}</span>
+                <span className="truncate">{contact.email || 'riska.dyra21@gmail.com'}</span>
               </p>
               <p className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-patriot-400 shrink-0" />
-                <span>{contact.location || 'SMP Negeri, Jawa Barat'}</span>
+                <span>{contact.location || 'SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat'}</span>
               </p>
             </div>
 
