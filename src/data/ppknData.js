@@ -224,13 +224,13 @@ export async function syncLeaderboardFromD1() {
 export const teacherProfile = {
   name: "Riska Puspita, S.Pd.",
   role: "Guru Mata Pelajaran PPKn SMP",
-  school: "SMP Negeri Indonesia",
+  school: "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi",
   avatarUrl: "/foto-profil.jpg",
   avatarZoom: 1,
   avatarX: 0,
   avatarY: 0,
   motto: "“Pancasila bukan sekadar untaian kata untuk dihafal saat upacara, melainkan denyut nadi dan panduan budi pekerti kita setiap hari.”",
-  bio: "Halo anak-anak hebat dan rekan pendidik! Saya Riska Puspita, mengajar mata pelajaran Pendidikan Pancasila dan Kewarganegaraan. Di ruang belajar digital ini, saya ingin mengajak kalian menjelajahi indahnya keberagaman Indonesia, memahami hak dan kewajiban warga negara, serta menumbuhkan karakter Pelajar Pancasila yang tangguh, adil, dan berintegritas.",
+  bio: "Halo anak-anak hebat dan rekan pendidik! Saya Riska Puspita, lahir di Tasikmalaya dan mengajar Pendidikan Pancasila dan Kewarganegaraan di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi. Saya lulusan S1 Pendidikan Kewarganegaraan UPI dengan predikat cumlaude dan program PPG, serta penulis 13 karya antologi. Di ruang belajar digital ini, saya ingin mengajak kalian menjelajahi indahnya keberagaman Indonesia, memahami hak dan kewajiban warga negara, serta menumbuhkan karakter Pelajar Pancasila yang tangguh, adil, dan berintegritas.",
   stats: [
     { label: "Tahun Mengabdi", value: "7+ Tahun" },
     { label: "Siswa Terbimbing", value: "1.200+" },
@@ -238,15 +238,15 @@ export const teacherProfile = {
     { label: "Modul Ajar Kreatif", value: "25+ Modul" },
   ],
   badges: [
-    "Guru Inovatif Kurikulum Merdeka",
-    "Fasilitator Utama P5 Nusantara",
-    "Pembina Sahabat Karakter SMP",
+    "Fasilitator Pembelajaran Mendalam Kabupaten Bekasi (2025)",
+    "Pengurus MGMP Pendidikan Pancasila Kabupaten Bekasi, Bidang Kurikulum & Asesmen (2026–2030)",
+    "Sahabat Teknologi Jawa Barat 2024",
   ],
   socials: {
-    instagram: "https://instagram.com",
-    youtube: "https://youtube.com",
-    tiktok: "https://tiktok.com",
-    email: "riska.puspita.ppkn@gmail.com",
+    instagram: "https://www.instagram.com/buriskapkn",
+    youtube: "https://www.youtube.com/@riska.puspita21",
+    tiktok: "https://www.tiktok.com/@riska.puspita",
+    email: "riska.dyra21@gmail.com",
     whatsapp: "https://wa.me/6282215009626"
   }
 };
