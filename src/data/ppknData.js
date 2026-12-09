@@ -4,7 +4,7 @@ export const teacherProfile = {
   name: "Riska Puspita, S.Pd.",
   role: "Guru Mata Pelajaran PPKn SMP",
   school: "SMP Negeri Indonesia",
-  avatarUrl: "",
+  avatarUrl: "/foto-profil.jpg",
   avatarZoom: 1,
   avatarX: 0,
   avatarY: 0,
