@@ -1,5 +1,226 @@
 import { supabase, isConfigured } from '../lib/supabaseClient';
 
+// ==============================================================================
+// LAPISAN API CLOUDFLARE D1 (WORKER) — FASE 1
+// ==============================================================================
+// Website ini sekarang memakai database Cloudflare D1 `website-ppkn-riska`
+// lewat Worker API (lihat folder cloudflare/: worker.js + wrangler.toml).
+// Browser pengunjung tidak bisa mengakses D1 langsung, jadi semua baca/tulis
+// data di bawah ini lewat Worker.
+//
+// KONFIGURASI (di Vercel: Project Settings > Environment Variables):
+//   VITE_D1_API_URL = URL Worker, mis. https://ruang-ppkn-api.<subdomain>.workers.dev
+//   (URL ini BOLEH publik — Worker-lah yang menjaga datanya.)
+//   Token admin TIDAK BOLEH dimasukkan ke env VITE_* (itu ikut terkirim ke
+//   semua pengunjung!). Token admin disimpan di localStorage browser admin
+//   (key `d1_admin_token`) lewat setD1AdminToken(), dan di secret Worker.
+//
+// POLA: localStorage tetap menjadi cache sinkron (semua getStored* tetap
+// sinkron seperti sebelumnya, supaya tidak ada komponen yang harus diubah),
+// D1 menjadi sumber kebenaran. Setiap simpan admin juga dikirim ke D1
+// (best-effort: bila API tidak terjangkau, data lokal tetap tersimpan dan
+// tidak ada error yang dilempar ke pengguna).
+// ==============================================================================
+
+const D1_API_URL =
+  (typeof import.meta !== 'undefined' &&
+    import.meta.env &&
+    import.meta.env.VITE_D1_API_URL) ||
+  '';
+const D1_ADMIN_TOKEN_KEY = 'd1_admin_token';
+
+export function isD1Configured() {
+  return typeof window !== 'undefined' && Boolean(D1_API_URL);
+}
+
+function getD1AdminToken() {
+  if (typeof window === 'undefined') return '';
+  try {
+    return localStorage.getItem(D1_ADMIN_TOKEN_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
+// Simpan token admin D1 di browser ini saja (dipanggil sekali dari UI admin).
+// Token TIDAK PERNAH ditulis ke repo/kode.
+export function setD1AdminToken(token) {
+  if (typeof window === 'undefined') return;
+  try {
+    if (token && String(token).trim()) {
+      localStorage.setItem(D1_ADMIN_TOKEN_KEY, String(token).trim());
+    } else {
+      localStorage.removeItem(D1_ADMIN_TOKEN_KEY);
+    }
+  } catch {
+    // abaikan bila localStorage tidak tersedia
+  }
+}
+
+// Panggil API Worker. Mengembalikan null (bukan throw) bila API belum
+// dikonfigurasi, token admin belum diisi, atau API tidak terjangkau —
+// pemanggil selalu jatuh ke data lokal.
+async function d1Fetch(path, { method = 'GET', body, admin = false } = {}) {
+  if (!isD1Configured()) return null;
+  const headers = { 'Content-Type': 'application/json' };
+  if (admin) {
+    const token = getD1AdminToken();
+    if (!token) return null;
+    headers.Authorization = `Bearer ${token}`;
+  }
+  try {
+    const res = await fetch(`${D1_API_URL}${path}`, {
+      method,
+      headers,
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  }
+}
+
+// Cek cepat apakah Worker + D1 bisa dihubungi (dipakai status di admin).
+export async function checkD1Connection() {
+  if (!isD1Configured()) return false;
+  const res = await d1Fetch('/api/health');
+  return Boolean(res && res.ok);
+}
+
+// --- Artikel <-> D1 ---------------------------------------------------------
+
+let d1ArticlesSyncStarted = false;
+let d1ArticlesSyncInFlight = null;
+
+// Tulis cache artikel lokal TANPA memicu sync balik ke D1 (mencegah loop).
+function writeArticlesCache(articles) {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem('admin_custom_articles', JSON.stringify(articles));
+  window.dispatchEvent(new CustomEvent('articles-updated', { detail: articles }));
+}
+
+// Ambil artikel dari D1 lalu gabungkan ke cache lokal (server menang untuk
+// id yang sama; artikel lokal yang belum ada di server tetap dipertahankan).
+export async function syncArticlesFromD1() {
+  if (!isD1Configured()) return getStoredArticles();
+  if (d1ArticlesSyncInFlight) return d1ArticlesSyncInFlight;
+  d1ArticlesSyncInFlight = (async () => {
+    try {
+      const withToken = Boolean(getD1AdminToken());
+      const data = await d1Fetch('/api/articles?limit=100', { admin: withToken });
+      if (!data || !Array.isArray(data.articles)) return getStoredArticles();
+      const server = data.articles;
+      const serverIds = new Set(server.map((a) => a && a.id).filter(Boolean));
+      const localOnly = getStoredArticles().filter((a) => a && a.id && !serverIds.has(a.id));
+      // Artikel lokal yang belum tersinkron (mis. draf baru) tetap di depan,
+      // sisanya mengikuti urutan server (published terbaru dulu).
+      const merged = [...localOnly, ...server];
+      writeArticlesCache(merged);
+      return merged;
+    } catch {
+      return getStoredArticles();
+    } finally {
+      d1ArticlesSyncInFlight = null;
+    }
+  })();
+  return d1ArticlesSyncInFlight;
+}
+
+// --- Komentar artikel <-> D1 -----------------------------------------------
+
+export async function syncArticleCommentsFromD1() {
+  if (!isD1Configured()) return getStoredArticleComments();
+  const data = await d1Fetch('/api/comments?limit=200', { admin: Boolean(getD1AdminToken()) });
+  if (!data || !Array.isArray(data.comments)) return getStoredArticleComments();
+  const server = data.comments;
+  const local = getStoredArticleComments();
+  const map = new Map();
+  local.forEach((c) => { if (c && c.id) map.set(c.id, c); });
+  server.forEach((c) => { if (c && c.id) map.set(c.id, c); }); // server menang
+  const merged = Array.from(map.values()).sort(
+    (a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0)
+  );
+  saveStoredArticleComments(merged);
+  return merged;
+}
+
+// Pembungkus yang dipakai komponen: utamakan D1 bila terkonfigurasi,
+// bila tidak, pakai jalur Supabase lama.
+export async function syncArticleComments() {
+  if (isD1Configured()) {
+    const fromD1 = await syncArticleCommentsFromD1();
+    if (fromD1) return fromD1;
+  }
+  return syncArticleCommentsFromSupabase();
+}
+
+// --- Konsultasi <-> D1 ------------------------------------------------------
+
+export async function submitConsultationToD1(inquiry) {
+  if (!isD1Configured() || !inquiry) return null;
+  const data = await d1Fetch('/api/consultations', {
+    method: 'POST',
+    body: {
+      id: inquiry.id,
+      student_name: inquiry.student_name,
+      grade: inquiry.grade,
+      contact: inquiry.contact,
+      message: inquiry.message,
+      status: inquiry.status || 'Belum Dibaca',
+      created_at: inquiry.created_at || null,
+    },
+  });
+  return data ? data.consultation : null;
+}
+
+export async function syncConsultationsFromD1() {
+  if (!isD1Configured() || !getD1AdminToken()) return getStoredConsultations();
+  const data = await d1Fetch('/api/consultations?limit=100', { admin: true });
+  if (!data || !Array.isArray(data.consultations)) return getStoredConsultations();
+  const local = getStoredConsultations();
+  const map = new Map();
+  local.forEach((c) => { if (c && c.id) map.set(String(c.id), c); });
+  data.consultations.forEach((c) => { if (c && c.id) map.set(String(c.id), c); });
+  const merged = Array.from(map.values()).sort(
+    (a, b) => new Date(b.created_at || 0) - new Date(a.created_at || 0)
+  );
+  if (typeof window !== 'undefined') {
+    localStorage.setItem('local_consultations', JSON.stringify(merged));
+    window.dispatchEvent(new CustomEvent('consultations-updated', { detail: merged }));
+  }
+  return merged;
+}
+
+// --- Leaderboard <-> D1 -----------------------------------------------------
+
+export async function submitLeaderboardScoreToD1(entry) {
+  if (!isD1Configured() || !entry) return null;
+  return d1Fetch('/api/leaderboard', {
+    method: 'POST',
+    body: {
+      name: entry.name,
+      grade: entry.grade,
+      school: entry.school || 'SMP',
+      score: entry.score,
+      badge: entry.badge,
+    },
+  });
+}
+
+export async function syncLeaderboardFromD1() {
+  if (!isD1Configured()) return getStoredLeaderboard();
+  const data = await d1Fetch('/api/leaderboard?limit=10');
+  if (!data || !Array.isArray(data.leaderboard) || data.leaderboard.length === 0) {
+    return getStoredLeaderboard();
+  }
+  if (typeof window !== 'undefined') {
+    localStorage.setItem('local_leaderboard', JSON.stringify(data.leaderboard));
+    window.dispatchEvent(new CustomEvent('leaderboard-updated', { detail: data.leaderboard }));
+  }
+  return data.leaderboard;
+}
+
 export const teacherProfile = {
   name: "Riska Puspita, S.Pd.",
   role: "Guru Mata Pelajaran PPKn SMP",
@@ -1014,6 +1235,19 @@ Semboyan **Bhinneka Tunggal Ika** yang dipetik dari kitab Sutasoma karya Mpu Tan
 ];
 
 export function getStoredArticles() {
+  // Bila D1 terkonfigurasi, mulai sinkronisasi latar sekali per sesi:
+  // artikel dari server akan masuk ke cache lokal dan halaman diperbarui
+  // lewat event 'articles-updated'. Nilai kembalian tetap sinkron seperti
+  // sebelumnya (cache lokal / artikel bawaan) supaya tidak ada komponen
+  // yang harus diubah.
+  if (
+    typeof window !== 'undefined' &&
+    isD1Configured() &&
+    !d1ArticlesSyncStarted
+  ) {
+    d1ArticlesSyncStarted = true;
+    syncArticlesFromD1().catch(() => {});
+  }
   if (typeof window === 'undefined') return defaultArticles;
   const raw = localStorage.getItem('admin_custom_articles');
   if (raw) {
@@ -1030,6 +1264,19 @@ export function getStoredArticles() {
 export function saveStoredArticles(articles) {
   if (typeof window !== 'undefined') {
     localStorage.setItem('admin_custom_articles', JSON.stringify(articles));
+    window.dispatchEvent(new CustomEvent('articles-updated', { detail: articles }));
+    // Sinkronisasi massal ke D1 (best-effort, butuh token admin).
+    // Array admin adalah sumber kebenaran: Worker akan upsert semua item
+    // dan menghapus baris yang sudah tidak ada di array (mis. artikel
+    // yang dihapus admin). Bila token belum diisi / API tidak terjangkau,
+    // data lokal tetap tersimpan dan tidak ada error.
+    if (isD1Configured() && getD1AdminToken()) {
+      d1Fetch('/api/articles/sync', {
+        method: 'POST',
+        admin: true,
+        body: { articles },
+      }).catch(() => {});
+    }
   }
 }
 
@@ -1134,6 +1381,23 @@ export async function addArticleComment({ articleSlug, articleTitle, authorName,
     console.warn('[Comments] Supabase insert fallback to local:', err);
   }
 
+  // Sync dengan D1 (Cloudflare) jika terkonfigurasi — pola sama, best-effort.
+  try {
+    if (isD1Configured()) {
+      await d1Fetch(`/api/articles/${encodeURIComponent(newComment.articleSlug)}/comments`, {
+        method: 'POST',
+        body: {
+          id: newComment.id,
+          articleTitle: newComment.articleTitle,
+          authorName: newComment.authorName,
+          content: newComment.content,
+        },
+      });
+    }
+  } catch (err) {
+    console.warn('[Comments] D1 insert fallback to local:', err);
+  }
+
   return newComment;
 }
 
@@ -1173,6 +1437,23 @@ export async function replyArticleComment(commentId, replyContent, replyAuthor =
     console.warn('[Comments] Supabase reply update fallback to local:', err);
   }
 
+  // Sync dengan D1 (Cloudflare) jika terkonfigurasi — butuh token admin.
+  try {
+    if (isD1Configured() && getD1AdminToken()) {
+      await d1Fetch(`/api/comments/${encodeURIComponent(commentId)}/reply`, {
+        method: 'PUT',
+        admin: true,
+        body: {
+          content: replyContent.trim(),
+          author: replyAuthor,
+          authorRole: 'Pendidik PPKn SMP',
+        },
+      });
+    }
+  } catch (err) {
+    console.warn('[Comments] D1 reply fallback to local:', err);
+  }
+
   return updated;
 }
 
@@ -1187,6 +1468,18 @@ export async function deleteArticleComment(commentId) {
     }
   } catch (err) {
     console.warn('[Comments] Supabase delete fallback to local:', err);
+  }
+
+  // Sync dengan D1 (Cloudflare) jika terkonfigurasi — butuh token admin.
+  try {
+    if (isD1Configured() && getD1AdminToken()) {
+      await d1Fetch(`/api/comments/${encodeURIComponent(commentId)}`, {
+        method: 'DELETE',
+        admin: true,
+      });
+    }
+  } catch (err) {
+    console.warn('[Comments] D1 delete fallback to local:', err);
   }
 
   return updated;
