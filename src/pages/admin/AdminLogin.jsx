@@ -143,14 +143,6 @@ export default function AdminLogin() {
             </button>
           </form>
 
-          {/* Quick Helper Credentials Note */}
-          <div className="p-3.5 rounded-2xl bg-slate-800/60 border border-slate-700/80 text-[11px] text-slate-400 space-y-1 text-center">
-            <p className="font-semibold text-slate-300">Kredensial Default Guru:</p>
-            <p className="font-mono text-gold-300">
-              Username: <strong className="text-white">admin</strong> | Sandi: <strong className="text-white">Polman@21</strong>
-            </p>
-          </div>
-
         </div>
 
         {/* Footer info */}
