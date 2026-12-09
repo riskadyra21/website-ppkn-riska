@@ -11,7 +11,7 @@ import {
   Share2,
   Sparkles
 } from 'lucide-react';
-import { getStoredPageSettings, getStoredConsultations, saveStoredConsultations } from '../data/ppknData';
+import { getStoredPageSettings, getStoredConsultations, saveStoredConsultations, submitConsultationToD1 } from '../data/ppknData';
 import { supabase, isConfigured } from '../lib/supabaseClient';
 
 // Clean SVG components for brand channels
@@ -75,6 +75,8 @@ export default function ContactPage() {
 
       const existing = getStoredConsultations();
       saveStoredConsultations([newInquiry, ...existing]);
+      // Kirim juga ke D1 (best-effort, bila terkonfigurasi)
+      submitConsultationToD1({ ...newInquiry, created_at: new Date().toISOString() }).catch(() => {});
 
       setSubmitSuccess(true);
       setStudentName('');

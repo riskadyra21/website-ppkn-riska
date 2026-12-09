@@ -10,7 +10,7 @@ import {
   Sparkles,
   Video
 } from 'lucide-react';
-import { teacherProfile } from '../data/ppknData';
+import { teacherProfile, submitConsultationToD1 } from '../data/ppknData';
 import { supabase, isConfigured } from '../lib/supabaseClient';
 
 // Clean SVG components for brand channels
@@ -66,6 +66,9 @@ export default function ContactSection() {
         });
         localStorage.setItem('local_consultations', JSON.stringify(existing));
       }
+
+      // Kirim juga ke D1 (best-effort, bila terkonfigurasi) — berlaku untuk kedua cabang di atas
+      submitConsultationToD1({ id: `inq-${Date.now()}`, student_name: studentName.trim(), grade: studentGrade, contact: contactInfo.trim() || 'Tidak dicantumkan', message: message.trim(), status: 'Belum Dibaca' }).catch(() => {});
 
       setSubmitSuccess(true);
       setStudentName('');

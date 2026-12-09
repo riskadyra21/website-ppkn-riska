@@ -13,7 +13,7 @@ import {
 import { 
   getStoredArticleComments, 
   addArticleComment, 
-  syncArticleCommentsFromSupabase 
+  syncArticleComments 
 } from '../data/ppknData';
 
 // Helper warna avatar berdasarkan nama
@@ -72,8 +72,8 @@ export default function ArticleCommentsSection({ articleSlug, articleTitle, teac
 
   // Sinkronisasi data komentar dan listener custom event
   useEffect(() => {
-    // Sync Supabase saat komponen dimount
-    syncArticleCommentsFromSupabase().then(res => {
+    // Sync komentar dari D1 (bila terkonfigurasi) saat komponen dimount
+    syncArticleComments().then(res => {
       if (Array.isArray(res)) setAllComments(res);
     });
 

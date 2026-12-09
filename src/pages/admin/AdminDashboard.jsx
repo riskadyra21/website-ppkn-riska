@@ -24,7 +24,7 @@ import {
   saveStoredPageSettings,
   getStoredArticleComments,
   saveStoredArticleComments,
-  syncArticleCommentsFromSupabase
+  syncArticleComments
 } from '../../data/ppknData';
 
 // Tabs
@@ -81,9 +81,9 @@ export default function AdminDashboard() {
     }
   }, [navigate]);
 
-  // Sync Supabase comments on mount & listen to changes
+  // Sync comments dari D1 (bila terkonfigurasi) on mount & listen to changes
   useEffect(() => {
-    syncArticleCommentsFromSupabase().then(res => {
+    syncArticleComments().then(res => {
       if (Array.isArray(res)) setComments(res);
     });
 
