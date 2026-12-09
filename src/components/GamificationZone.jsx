@@ -16,7 +16,7 @@ import {
   Award,
   Users
 } from 'lucide-react';
-import { pancasilaMatchingData, misiNusantaraCases, defaultLeaderboard } from '../data/ppknData';
+import { pancasilaMatchingData, misiNusantaraCases, defaultLeaderboard, syncLeaderboardFromD1 } from '../data/ppknData';
 import { supabase, isConfigured } from '../lib/supabaseClient';
 
 const iconComponents = {
@@ -70,6 +70,10 @@ export default function GamificationZone({ refreshTrigger }) {
           return;
         }
       }
+
+      // Coba D1 dulu (bila terkonfigurasi)
+      const fromD1 = await syncLeaderboardFromD1();
+      if (fromD1 && fromD1.length > 0) { setLeaderboardList(fromD1); setIsLoadingLeaderboard(false); return; }
 
       // Fallback Local Storage
       const local = localStorage.getItem('local_leaderboard');

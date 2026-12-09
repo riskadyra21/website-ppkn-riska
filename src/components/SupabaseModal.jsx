@@ -14,11 +14,13 @@ import {
   Terminal 
 } from 'lucide-react';
 import { SUPABASE_URL, SUPABASE_ANON_KEY, isConfigured, setSupabaseCredentials } from '../lib/supabaseClient';
+import { setD1AdminToken } from '../data/ppknData';
 import { pingSupabase, getSupabasePingStatus } from '../lib/supabasePing';
 
 export default function SupabaseModal({ isOpen, onClose }) {
   const [url, setUrl] = useState(SUPABASE_URL || '');
   const [key, setKey] = useState(SUPABASE_ANON_KEY || '');
+  const [d1Token, setD1Token] = useState(() => localStorage.getItem('d1_admin_token') || '');
   const [activeTab, setActiveTab] = useState('ping'); // 'ping' | 'credentials' | 'history' | 'cron'
   const [pingStatus, setPingStatus] = useState(() => getSupabasePingStatus());
   const [isPinging, setIsPinging] = useState(false);
@@ -40,6 +42,9 @@ export default function SupabaseModal({ isOpen, onClose }) {
 
   const handleSaveCredentials = (e) => {
     e.preventDefault();
+    // Simpan token admin D1 dulu (hanya localStorage, tanpa reload),
+    // karena setSupabaseCredentials me-reload halaman.
+    setD1AdminToken(d1Token);
     setSupabaseCredentials(url, key);
   };
 
@@ -377,6 +382,23 @@ export default function SupabaseModal({ isOpen, onClose }) {
                   onChange={(e) => setKey(e.target.value)}
                   className="w-full px-4 py-2.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold-400"
                 />
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold text-slate-700 flex items-center gap-1.5">
+                  <Key className="w-3.5 h-3.5 text-slate-400" />
+                  <span>Token Admin D1 (Cloudflare)</span>
+                </label>
+                <input
+                  type="password"
+                  placeholder="Token dari wrangler secret (ADMIN_TOKEN)"
+                  value={d1Token}
+                  onChange={(e) => setD1Token(e.target.value)}
+                  className="w-full px-4 py-2.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-gold-400"
+                />
+                <p className="text-[10px] text-slate-400 leading-relaxed">
+                  Token ini hanya tersimpan di browser ini (localStorage) dan dipakai untuk menyimpan artikel/komentar ke database Cloudflare D1. Token tidak pernah masuk ke kode atau repository.
+                </p>
               </div>
 
               <div className="flex gap-2 pt-2">

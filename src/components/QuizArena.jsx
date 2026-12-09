@@ -13,7 +13,7 @@ import {
   ShieldCheck,
   Send
 } from 'lucide-react';
-import { timedQuizPool } from '../data/ppknData';
+import { timedQuizPool, submitLeaderboardScoreToD1 } from '../data/ppknData';
 import { supabase, isConfigured } from '../lib/supabaseClient';
 
 const QUESTION_TIME_LIMIT = 20; // 20 detik per soal sesuai PRD
@@ -191,6 +191,9 @@ export default function QuizArena({ onQuizCompleted }) {
       // Sort descending
       localLeaderboard.sort((a, b) => b.score - a.score);
       localStorage.setItem('local_leaderboard', JSON.stringify(localLeaderboard.slice(0, 10)));
+
+      // Kirim juga ke D1 (best-effort, bila terkonfigurasi)
+      submitLeaderboardScoreToD1({ name: studentName.trim(), grade: studentGrade, school: 'SMP', score, badge }).catch(() => {});
 
       setScoreSubmitted(true);
       if (onQuizCompleted) {
