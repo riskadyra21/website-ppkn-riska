@@ -899,79 +899,271 @@ export function saveStoredBankSoalDownloads(items) {
 
 export const defaultDigitalProducts = [
   {
-    id: "prod-1",
-    title: "Paket Lengkap Modul Ajar PPKn Fase D 1 Tahun Penuh (Kelas 7, 8, 9)",
-    category: "Modul Ajar",
-    price: 49000,
-    originalPrice: 99000,
-    rating: 5.0,
-    salesCount: 480,
+    id: "prod-lynk-1",
+    title: "GRAB IT! Classroom Battle Card Game Media Pembelajaran Kolaboratif & Kompetitif untuk Guru Kreatif",
+    category: "Kartu Permainan",
+    price: 14900,
+    originalPrice: 35000,
     badge: "Best Seller",
-    thumbnailText: "MODUL AJAR 1 TAHUN",
+    thumbnailText: "GRAB IT!",
+    color: "from-red-600 to-rose-700",
+    image: "https://cdn.lynkid.my.id/products/04-11-2026/1793798920590_1360520.webp",
+    buyUrl: "https://lynk.id/riskapuspita/ywd64468j2ww",
+    description: "Game kartu rebut jawaban: guru membacakan soal lewat aplikasi browser, murid berebut kartu jawaban benar sebelum sirene berbunyi. File digital siap print untuk semua mapel dan jenjang.",
+    features: [
+      "Link aplikasi pembaca soal di browser",
+      "25 kartu jawaban siap potong",
+      "Format soal bisa diedit guru",
+      "Lembar asesmen dan panduan main"
+    ]
+  },
+  {
+    id: "prod-lynk-2",
+    title: "Learning Arena Board Game Media Pembelajaran Seru Semua Mapel untuk Guru Kreatif",
+    category: "Board Game",
+    price: 14900,
+    originalPrice: 35000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "LEARNING ARENA",
     color: "from-blue-600 to-indigo-700",
-    description: "Dokumen administrasi guru PPKn Kurikulum Merdeka terlengkap mencakup Alur Tujuan Pembelajaran (ATP), Modul Ajar siap cetak/edit, LKPD siswa, bahan ajar, dan instrumen asesmen diagnostik, formatif, serta sumatif.",
+    image: "https://cdn.lynkid.my.id/products/21-11-2026/1795271884221_7095613.webp",
+    buyUrl: "https://lynk.id/riskapuspita/xxz22k3m7kp9",
+    description: "Board game lintasan 36 kotak: lempar dadu, jawab soal di kotak pertanyaan, dan kumpulkan poin lewat kartu tantangan dan aksi. File digital siap print untuk semua mapel, tanpa proyektor dan HP murid.",
     features: [
-      "File Microsoft Word (.docx) 100% bisa diedit",
-      "Sesuai Capaian Pembelajaran (CP) terbaru",
-      "Bonus Alur Tujuan Pembelajaran (ATP) & Program Semester",
-      "Dilengkapi Rubrik Penilaian & Lembar Observasi Karakter"
+      "Papan 36 kotak siap print",
+      "Kartu soal, poin, dan tantangan",
+      "Untuk semua mapel dan jenjang",
+      "Tanpa proyektor dan HP murid"
     ]
   },
   {
-    id: "prod-2",
-    title: "E-Book: Desain Pembelajaran PPKn Interaktif & Anti-Membosankan",
-    category: "E-Book Guru",
-    price: 35000,
-    originalPrice: 65000,
-    rating: 4.9,
-    salesCount: 310,
-    badge: "Rekomendasi",
-    thumbnailText: "E-BOOK METODE MENGAJAR",
-    color: "from-amber-500 to-gold-600",
-    description: "Buku panduan praktis karya Riska Puspita, S.Pd. berisi 25 metode pembelajaran kreatif untuk mengubah persepsi belajar PPKn dari hafalan pasif menjadi eksplorasi kritis, studi kasus kelas, dan simulasi seru.",
+    id: "prod-lynk-3",
+    title: "Domino Studio Aplikasi Generator Kartu Domino Media Pembelajaran untuk Guru Kreatif",
+    category: "Aplikasi Web",
+    price: 14900,
+    originalPrice: 35000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "DOMINO STUDIO",
+    color: "from-amber-500 to-orange-600",
+    image: "https://cdn.lynkid.my.id/products/25-10-2026/1792931276257_3019934.webp",
+    buyUrl: "https://lynk.id/riskapuspita/d9r1r7kkqjgy",
+    description: "Aplikasi web yang otomatis membuat kartu domino siap print dari daftar soal dan jawaban guru. Dilengkapi panduan dan tips pemakaian di kelas.",
     features: [
-      "Format PDF Berkualitas Tinggi (140 Halaman)",
-      "Langkah-langkah praktis simulasi sidang & pemilu kelas",
-      "Teknik penilaian otentik tanpa pusing merekap",
-      "Studi kasus nyata dinamika remaja SMP"
+      "Kartu domino otomatis dari daftar soal-jawaban",
+      "Output siap print (PDF/Word)",
+      "Untuk semua mapel dan jenjang",
+      "Panduan dan tips pakai di kelas"
     ]
   },
   {
-    id: "prod-3",
-    title: "Bundle 35 Template Slide Canva & PPT Materi PPKn SMP Siap Mengajar",
-    category: "Media Presentasi",
-    price: 39000,
-    originalPrice: 75000,
-    rating: 4.9,
-    salesCount: 420,
-    badge: "Eksklusif Guru",
-    thumbnailText: "35 SLIDE CANVA & PPT",
-    color: "from-patriot-600 to-red-700",
-    description: "Kumpulan template presentasi estetik, rapi, dan kaya visual bertema nasionalis modern untuk mengajar di kelas maupun presentasi supervisi kepala sekolah.",
-    features: [
-      "Link Template Canva Siap Duplikat & File .PPTX",
-      "Animasi transisi halus dan ilustrasi profesional",
-      "Mencakup seluruh bab Kelas 7, 8, dan 9",
-      "Bisa diedit di HP, laptop, atau tablet"
-    ]
-  },
-  {
-    id: "prod-4",
-    title: "Master Kit Modul Proyek P5 SMP (Bhinneka, Suara Demokrasi, Kearifan Lokal)",
-    category: "Proyek P5",
-    price: 29000,
-    originalPrice: 59000,
-    rating: 4.8,
-    salesCount: 260,
-    badge: "Praktis",
-    thumbnailText: "MASTER KIT P5",
+    id: "prod-lynk-4",
+    title: "Kotak Huruf Generator Kotak Huruf Acak Media Pembelajaran Seru Semua Mapel untuk Guru Kreatif",
+    category: "Aplikasi Web",
+    price: 14900,
+    originalPrice: 35000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "KOTAK HURUF",
     color: "from-emerald-600 to-teal-700",
-    description: "Panduan fasilitator proyek Penguatan Profil Pelajar Pancasila siap pakai, dilengkapi modul proyek rinci, jadwal aktivitas mingguan, lembar kerja siswa, dan rubrik penilaian rapor P5.",
+    image: "https://cdn.lynkid.my.id/products/22-11-2026/1795328742478_8534105.webp",
+    buyUrl: "https://lynk.id/riskapuspita/zg1yllengx7l",
+    description: "Aplikasi web generator kotak huruf acak sekali klik: ukuran kotak dan jumlah kata bisa diatur, ada opsi timer. Jalan di browser tanpa instalasi, dilengkapi panduan.",
     features: [
-      "3 Tema P5 Lengkap untuk SMP",
-      "Format Rapor & Rubrik Asesmen Siap Pakai",
-      "Panduan Gelar Karya Siswa & Pameran Budaya",
-      "File DOCX dan PDF"
+      "Kotak huruf acak sekali klik",
+      "Ukuran kotak dan jumlah kata bisa diatur",
+      "Opsi timer",
+      "Jalan di browser tanpa instalasi"
+    ]
+  },
+  {
+    id: "prod-lynk-5",
+    title: "Find Your Match Kartu Hak Kewajiban",
+    category: "Kartu Permainan",
+    price: 14900,
+    originalPrice: 35000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "FIND YOUR MATCH",
+    color: "from-violet-600 to-purple-700",
+    image: "https://cdn.lynkid.my.id/products/25-10-2026/1792921365520_9577763.webp",
+    buyUrl: "https://lynk.id/riskapuspita/59kwkg1nk927",
+    description: "Game kartu pasangan hak dan kewajiban PPKn: murid mencari pasangan kartu yang cocok. File digital siap print, tanpa proyektor dan HP murid.",
+    features: [
+      "Kartu pasangan hak-kewajiban PPKn",
+      "Murid mencari pasangan yang cocok",
+      "File digital siap print",
+      "Tanpa proyektor dan HP murid"
+    ]
+  },
+  {
+    id: "prod-lynk-6",
+    title: "Piramida CUP Pend. Pancasila",
+    category: "Game Kelas",
+    price: 9900,
+    originalPrice: 15000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "PIRAMIDA CUP",
+    color: "from-sky-600 to-cyan-700",
+    image: "https://cdn.lynkid.my.id/products/04-11-2026/1793616350316_7612759.webp",
+    buyUrl: "https://lynk.id/riskapuspita/erl10x4r05qq",
+    description: "Game review lembaga penegak hukum: susun cup plastik jadi piramida setelah menjawab soal. File digital 21 halaman siap print, tanpa proyektor dan HP murid.",
+    features: [
+      "Susun cup jadi piramida setelah jawab soal",
+      "Materi lembaga penegak hukum",
+      "File digital 21 halaman siap print",
+      "Tanpa proyektor dan HP murid"
+    ]
+  },
+  {
+    id: "prod-lynk-7",
+    title: "Civic Arena Macam-macam Norma — Pendidikan Pancasila Kelas 7",
+    category: "Board Game",
+    price: 9900,
+    originalPrice: 14900,
+    badge: "Teruji di Kelas",
+    thumbnailText: "CIVIC ARENA KELAS 7",
+    color: "from-emerald-600 to-green-700",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452270554_2527383.webp",
+    buyUrl: "https://lynk.id/riskapuspita/dl6pgl8zdn5g",
+    description: "Board game macam-macam norma Pendidikan Pancasila Kelas 7: lintasan 40 kotak dan kartu soal. File digital siap print.",
+    features: [
+      "Lintasan 40 kotak",
+      "Kartu soal macam-macam norma",
+      "Pendidikan Pancasila Kelas 7",
+      "File digital siap print"
+    ]
+  },
+  {
+    id: "prod-lynk-8",
+    title: "Civic Arena Tata Urutan Perundang-undangan — Pendidikan Pancasila Kelas 8",
+    category: "Board Game",
+    price: 9900,
+    originalPrice: 14900,
+    badge: "Teruji di Kelas",
+    thumbnailText: "CIVIC ARENA KELAS 8",
+    color: "from-blue-600 to-sky-700",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452009727_1608530.webp",
+    buyUrl: "https://lynk.id/riskapuspita/q4red4qkwwm6",
+    description: "Board game tata urutan perundang-undangan Pendidikan Pancasila Kelas 8: lintasan 40 kotak dan kartu soal bergambar. File digital siap print.",
+    features: [
+      "Lintasan 40 kotak",
+      "Kartu soal bergambar tata urutan perundang-undangan",
+      "Pendidikan Pancasila Kelas 8",
+      "File digital siap print"
+    ]
+  },
+  {
+    id: "prod-lynk-9",
+    title: "Civic Arena SPEAK UP! Kemerdekaan Berpendapat — Pendidikan Pancasila Kelas 9",
+    category: "Board Game",
+    price: 9900,
+    originalPrice: 14900,
+    badge: "Teruji di Kelas",
+    thumbnailText: "CIVIC ARENA KELAS 9",
+    color: "from-rose-600 to-red-700",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793451577836_1314202.webp",
+    buyUrl: "https://lynk.id/riskapuspita/zo7q0zq9o276",
+    description: "Board game kemerdekaan berpendapat Pendidikan Pancasila Kelas 9: lintasan 40 kotak dan kartu soal bergambar. Murid tetap duduk di tempat; file digital siap print.",
+    features: [
+      "Lintasan 40 kotak",
+      "Kartu soal bergambar kemerdekaan berpendapat",
+      "Pendidikan Pancasila Kelas 9",
+      "Murid tetap duduk di tempat"
+    ]
+  },
+  {
+    id: "prod-lynk-10",
+    title: "Bundling Civic Arena Pendidikan Pancasila Kelas 7, 8, 9",
+    category: "Bundel",
+    price: 23900,
+    originalPrice: 45000,
+    badge: "Hemat",
+    thumbnailText: "BUNDEL CIVIC ARENA",
+    color: "from-amber-500 to-yellow-600",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793452566267_8601676.webp",
+    buyUrl: "https://lynk.id/riskapuspita/11vj015mgr11",
+    description: "Bundel 3 game Civic Arena (Macam-macam Norma, Tata Urutan Perundang-undangan, dan SPEAK UP!): file digital siap print untuk Kelas 7, 8, dan 9.",
+    features: [
+      "3 board game Civic Arena sekaligus",
+      "Pendidikan Pancasila Kelas 7, 8, dan 9",
+      "Lintasan 40 kotak + kartu soal",
+      "File digital siap print"
+    ]
+  },
+  {
+    id: "prod-lynk-11",
+    title: "Request Board Game Pembelajaran - PO (Pre-Order) Board Game Pembelajaran — Semua Mapel",
+    category: "Pre-Order",
+    price: 19900,
+    originalPrice: 35000,
+    badge: "Pre-Order",
+    thumbnailText: "PO BOARD GAME",
+    color: "from-slate-700 to-slate-900",
+    image: "https://cdn.lynkid.my.id/products/02-11-2026/1793453459974_9001300.webp",
+    buyUrl: "https://lynk.id/riskapuspita/d3yxm3xeq36g",
+    description: "Pesan board game custom untuk semua mapel: pembeli menentukan mapel, kelas, dan materi; dibuatkan board game PDF siap print (estimasi maks 14 hari). File dikirim setelah pembeli mengonfirmasi detail pesanan.",
+    features: [
+      "Board game custom semua mapel",
+      "Pembeli tentukan mapel, kelas, dan materi",
+      "Estimasi pengerjaan maks 14 hari",
+      "File PDF siap print"
+    ]
+  },
+  {
+    id: "prod-lynk-12",
+    title: "Kumpulan Amanat Upacara by Riska Puspita",
+    category: "Dokumen Digital",
+    price: 9900,
+    originalPrice: 15000,
+    badge: "Teruji di Kelas",
+    thumbnailText: "AMANAT UPACARA",
+    color: "from-stone-600 to-stone-800",
+    image: "https://cdn.lynkid.my.id/products/21-10-2026/1792561596815_4932902.webp",
+    buyUrl: "https://lynk.id/riskapuspita/vnvdx7ezkjnl",
+    description: "Kumpulan 20 naskah amanat upacara format PDF dengan bahasa umum untuk sekolah negeri dan tidak menyudutkan murid. Bisa disalin, diedit, dan langsung dibawakan; update gratis selamanya plus bonus.",
+    features: [
+      "20 naskah amanat upacara (PDF)",
+      "Bahasa umum, cocok untuk sekolah negeri",
+      "Bisa disalin dan diedit",
+      "Update gratis selamanya + bonus"
+    ]
+  },
+  {
+    id: "prod-lynk-13",
+    title: "Finansial Tracker - Aplikasi Pencatat Keuangan & Aset Pribadi Web",
+    category: "Aplikasi Web",
+    price: 49000,
+    originalPrice: null,
+    author: "Andira Harthony Pratama",
+    badge: "",
+    thumbnailText: "FINANSIAL TRACKER",
+    color: "from-teal-600 to-emerald-700",
+    image: "https://cdn.lynkid.my.id/products/25-10-2026/1792935296322_2155554.webp",
+    buyUrl: "https://lynk.id/riskapuspita/m1k41dm946gv",
+    description: "Aplikasi web pencatat pemasukan-pengeluaran dan pemantau aset/kekayaan bersih real-time, by Andira Harthony Pratama. Dashboard interaktif, klasifikasi belanja otomatis, dan target budgeting; akses lewat browser plus panduan.",
+    features: [
+      "Catat pemasukan dan pengeluaran",
+      "Pantau aset dan kekayaan bersih real-time",
+      "Dashboard interaktif dan target budgeting",
+      "Akses lewat browser + panduan"
+    ]
+  },
+  {
+    id: "prod-lynk-14",
+    title: "HabitTracker Web App Aplikasi Pencatat Kebiasaan dan Produktivitas",
+    category: "Aplikasi Web",
+    price: 29000,
+    originalPrice: null,
+    author: "Andira Harthony Pratama",
+    badge: "",
+    thumbnailText: "HABITTRACKER",
+    color: "from-indigo-600 to-violet-700",
+    image: "https://cdn.lynkid.my.id/products/25-10-2026/1792935335180_1463014.webp",
+    buyUrl: "https://lynk.id/riskapuspita/vvqo6p055zg9",
+    description: "Aplikasi web pencatat kebiasaan harian dan produktivitas, by Andira Harthony Pratama. Visualisasi progres, pengingat, dan statistik; akses lewat browser, lisensi permanen tanpa langganan bulanan, plus panduan.",
+    features: [
+      "Catat kebiasaan harian",
+      "Visualisasi progres dan statistik",
+      "Pengingat",
+      "Lisensi permanen tanpa langganan bulanan"
     ]
   }
 ];
@@ -1025,7 +1217,7 @@ export const defaultPageSettings = {
   },
   products: {
     heroTitle: "Marketplace Produk Digital Guru PPKn",
-    heroSubtitle: "Koleksi modul ajar 1 tahun lengkap, slide presentasi Canva siap pakai, dan e-book inovasi pembelajaran karya Riska Puspita, S.Pd. untuk mempermudah administrasi mengajar Anda."
+    heroSubtitle: "Koleksi game dan media pembelajaran siap print karya Riska Puspita, S.Pd. — teruji di kelas, tanpa proyektor dan HP murid, untuk semua mapel."
   }
 };
 
