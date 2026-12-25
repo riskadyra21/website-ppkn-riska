@@ -34,12 +34,12 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs sm:text-sm text-slate-400 max-w-md leading-relaxed">
-              Portal edukasi kewarganegaraan dan media berbagi perangkat pembelajaran gratis bagi guru PPKn se-Indonesia untuk menciptakan generasi penerus bangsa yang berkarakter Pancasila.
+              Website pribadi Riska Puspita, S.Pd. — guru Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara. Isinya artikel pembelajaran dan game kelas siap print buat guru.
             </p>
 
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs text-slate-300">
               <Shield className="w-3.5 h-3.5 text-patriot-400" />
-              <span>Satu Nusa, Satu Bangsa, Satu Bahasa Kita</span>
+              <span>Belajar Asik Pakai Games</span>
             </div>
           </div>
 
@@ -49,15 +49,15 @@ export default function Footer() {
               Halaman Website
             </h5>
             <ul className="space-y-2 text-xs text-slate-400 font-medium">
-              <li><Link to="/profil" className="hover:text-gold-400 transition-colors">Profil & Dedikasi Guru</Link></li>
-              <li><Link to="/bank-soal" className="hover:text-gold-400 transition-colors">Bank Soal PPKn (Download Gratis)</Link></li>
-              <li><Link to="/produk" className="hover:text-gold-400 transition-colors">Marketplace Produk Digital Guru</Link></li>
-              <li><Link to="/artikel" className="hover:text-gold-400 transition-colors">Artikel & Wawasan PPKn</Link></li>
-              <li><Link to="/portofolio" className="hover:text-gold-400 transition-colors">Galeri Proyek P5 Nusantara</Link></li>
-              <li><Link to="/contact" className="hover:text-gold-400 transition-colors">Contact / Hubungi Bu Riska</Link></li>
+              <li><Link to="/profil" className="hover:text-gold-400 transition-colors">Profil</Link></li>
+              <li><Link to="/bank-soal" className="hover:text-gold-400 transition-colors">Bank Soal</Link></li>
+              <li><Link to="/produk" className="hover:text-gold-400 transition-colors">Produk Digital</Link></li>
+              <li><Link to="/artikel" className="hover:text-gold-400 transition-colors">Artikel</Link></li>
+              <li><Link to="/portofolio" className="hover:text-gold-400 transition-colors">Portofolio</Link></li>
+              <li><Link to="/contact" className="hover:text-gold-400 transition-colors">Kontak</Link></li>
               <li className="pt-2">
                 <Link to="/admin/login" className="hover:text-gold-400 transition-colors text-slate-500 text-[11px] font-semibold">
-                  🔐 Panel Masuk Guru (Admin)
+                  Panel Admin
                 </Link>
               </li>
             </ul>
@@ -100,7 +100,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-medium">
           <p>© {new Date().getFullYear()} {pageSettings.general?.siteName || 'Ruang PPKn Interaktif'} – {pageSettings.general?.teacherName || 'Riska Puspita, S.Pd.'}. All Rights Reserved.</p>
           <div className="flex items-center gap-1.5 text-slate-400">
-            <span>Didedikasikan untuk kemajuan pendidikan kewarganegaraan Indonesia</span>
+            <span>Ditulis dan dikelola sendiri oleh Riska Puspita</span>
             <Heart className="w-3.5 h-3.5 text-patriot-500 fill-patriot-500" />
           </div>
         </div>

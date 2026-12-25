@@ -125,7 +125,7 @@ export default function HomePage() {
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/10 text-slate-900 text-xs sm:text-sm font-extrabold tracking-wider uppercase border border-black/15">
                 <span>PENDIDIK PPKn SMP</span>
                 <span>•</span>
-                <span>FASILITATOR P5</span>
+                <span>FASILITATOR PEMBELAJARAN MENDALAM</span>
                 <span>•</span>
                 <span>KONTEN KREATOR EDUKASI</span>
               </div>
@@ -138,7 +138,7 @@ export default function HomePage() {
               {/* Narrative Subtext */}
               <p className="text-slate-900/90 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl font-medium">
                 {pageSettings.home?.heroSubtitle || 
-                  "Guru Pendidikan Pancasila & Kewarganegaraan yang berdedikasi menghadirkan pembelajaran interaktif, kontekstual, dan bermakna bagi generasi muda Indonesia. Di sini, Anda dapat mengunduh bank soal gratis, memiliki produk ajar digital, serta membaca wawasan pedagogik terkini."
+                  "Guru Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi. Saya mengajar pakai game kartu dan board game buatan sendiri — tanpa proyektor, tanpa HP murid. Di sini ada artikel pembelajaran, media ajar siap print, dan cerita dari kelas saya."
                 }
               </p>
 
@@ -156,11 +156,11 @@ export default function HomePage() {
                 </a>
 
                 <Link
-                  to="/bank-soal"
+                  to="/artikel"
                   className="px-6 sm:px-8 py-3.5 rounded-full bg-white/90 hover:bg-white text-slate-950 font-bold text-xs sm:text-sm shadow-md border-2 border-slate-950 transition-all duration-200 flex items-center gap-2 hover:scale-[1.02]"
                 >
                   <Download className="w-4 h-4 text-patriot-600" />
-                  <span>Unduh Bank Soal Gratis</span>
+                  <span>Lihat Bank Soal</span>
                 </Link>
               </div>
 
@@ -174,7 +174,7 @@ export default function HomePage() {
       <section className="bg-[#F4F4F5] py-12 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <p className="text-center text-xs sm:text-sm md:text-base font-medium text-slate-700 max-w-3xl mx-auto leading-relaxed">
-            Aku seorang pendidik PPKn jenjang SMP dan pegiat Kurikulum Merdeka. Saat ini aktif membagikan perangkat ajar, bank soal gratis, dan media belajar digital. Yuk, kenalan lebih dalam lewat kanal sosial mediaku!
+            Aku guru Pendidikan Pancasila SMP, fasilitator Pembelajaran Mendalam Kabupaten Bekasi, dan pembuat game pembelajaran. Yuk kenalan lebih dekat lewat media sosialku:
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto">
@@ -251,7 +251,7 @@ export default function HomePage() {
                 </h3>
                 
                 <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed font-normal">
-                  Menghafal pasal hukum tanpa memahami penerapannya sering membuat siswa bosan. Bersama Bu Riska, temukan metode belajar aktif berbasis simulasi sidang parlemen cilik, klinik konstitusi, dan analisis kasus nyata pergaulan remaja yang relevan dengan kehidupan sehari-hari.
+                  Di kelas saya, murid belajar sambil bermain: rebut kartu jawaban, jalan di papan board game, cari pasangan kartu hak dan kewajiban. Semua murid tetap duduk di tempatnya — tidak perlu proyektor, tidak perlu HP. Yang penting mereka berani berpendapat dan paham alasannya.
                 </p>
               </div>
 
@@ -279,26 +279,26 @@ export default function HomePage() {
                 <div className="space-y-3 relative z-10">
                   <div className="flex items-center justify-between">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400 bg-emerald-950/80 px-3 py-1 rounded-full border border-emerald-800">
-                      100% Gratis untuk Guru
+                      Artikel Baru Setiap Hari
                     </span>
-                    <span className="text-xs text-slate-400 font-semibold">Format .DOCX Word</span>
+                    <span className="text-xs text-slate-400 font-semibold">Berbasis Data Resmi</span>
                   </div>
 
                   <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-                    Perangkat Ajar & Bank Soal Siap Pakai
+                    Artikel Pembelajaran Pendidikan Pancasila
                   </h3>
 
                   <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-normal">
-                    Pangkas waktu administrasi mengajar Anda. Dapatkan koleksi bank soal sumatif Kurikulum Merdeka (Word .docx) yang dapat diedit bebas, lengkap dengan kisi-kisi dan pedoman penskoran resmi.
+                    Saya menulis artikel seputar Pendidikan Pancasila SMP: modul ajar, kokurikuler, Pembelajaran Mendalam, sampai jadwal penting sekolah. Isinya berdasarkan sumber resmi — bukan karangan — dan ditulis dari pengalaman mengajar saya sendiri.
                   </p>
                 </div>
 
                 <div className="pt-6 relative z-10">
                   <Link
-                    to="/bank-soal"
+                    to="/artikel"
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-black text-xs shadow-md transition-transform hover:scale-[1.02]"
                   >
-                    <span>Buka Katalog Bank Soal Gratis</span>
+                    <span>Baca Artikel Terbaru</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -311,17 +311,17 @@ export default function HomePage() {
                 <div className="space-y-3 relative z-10">
                   <div className="flex items-center justify-between">
                     <span className="text-[11px] font-bold uppercase tracking-wider text-gold-400 bg-amber-950/80 px-3 py-1 rounded-full border border-gold-800">
-                      Marketplace Guru
+                      Game Siap Print
                     </span>
-                    <span className="text-xs text-slate-400 font-semibold">Siap Pakai 1 Tahun</span>
+                    <span className="text-xs text-slate-400 font-semibold">Tanpa Proyektor & HP Murid</span>
                   </div>
 
                   <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-                    Produk Digital & Modul Ajar Interaktif
+                    Game Pembelajaran Buatan Sendiri
                   </h3>
 
                   <p className="text-slate-300 text-xs sm:text-sm leading-relaxed font-normal">
-                    Akselerasi proses pembelajaran di kelas dengan modul ajar 1 tahun lengkap, slide presentasi interaktif Canva, dan panduan proyek P5 karya Riska Puspita, S.Pd.
+                    GRAB IT!, Civic Arena, Domino Studio, dan game lain yang sudah saya pakai sendiri di kelas. File digital siap print untuk semua mata pelajaran, lengkap dengan panduan mainnya.
                   </p>
                 </div>
 
@@ -330,7 +330,7 @@ export default function HomePage() {
                     to="/produk"
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-400 hover:bg-gold-300 text-slate-950 font-black text-xs shadow-md transition-transform hover:scale-[1.02]"
                   >
-                    <span>Buka Etalase Produk Digital</span>
+                    <span>Lihat Produknya</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
@@ -361,13 +361,13 @@ export default function HomePage() {
 
               <div className="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed font-medium">
                 <p>
-                  Mengawali pengabdian sebagai pendidik Pendidikan Pancasila dan Kewarganegaraan sejak tahun 2017 mengajarkanku banyak hal tentang pentingnya keteladanan moral dan ketahanan karakter generasi penerus bangsa.
+                  Saya mulai mengajar tahun 2017, dan sejak 2020 mengajar Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara. Masalah yang paling sering saya temui: murid sebenarnya berani berpendapat, tapi belum tahu cara menyampaikan pendapat yang tepat.
                 </p>
                 <p>
-                  Tantangan era digital dan hadirnya Kurikulum Merdeka Fase D membuka pintu inovasi baru. Bersama siswa di sekolah, kami mengubah materi hukum dan pasal-pasal konstitusi menjadi ruang dialog terbuka, simulasi pemilu sekolah, dan proyek aksi nyata bertema kebinekaan.
+                  Karena ruang kelas kami sempit dan tidak semua kelas punya proyektor, saya membuat game yang bisa dimainkan sambil duduk: kartu, papan, dan dadu. Ternyata cara ini yang paling membuat murid terlibat — dan guru lain mulai memintanya.
                 </p>
                 <p>
-                  Kini, di samping mengajar di kelas, aku mendedikasikan diri untuk merancang perangkat ajar terstruktur, berbagi bank soal gratis, dan menginspirasi rekan guru di seantero nusantara agar mata pelajaran PPKn selalu dirindukan oleh anak-anak Indonesia.
+                  Sekarang, selain mengajar dan jadi wali kelas, saya fasilitator Pembelajaran Mendalam Kabupaten Bekasi dan pengurus MGMP Pendidikan Pancasila. Website ini tempat saya menulis dan membagikan media ajar itu.
                 </p>
               </div>
 
@@ -397,8 +397,8 @@ export default function HomePage() {
                     />
                   ) : (
                     <img 
-                      src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80" 
-                      alt="Aktivitas Pembelajaran Bu Riska" 
+                      src="/foto-profil.jpg" 
+                      alt="Riska Puspita, S.Pd." 
                       className="w-full h-full object-cover"
                     />
                   )}
@@ -407,13 +407,13 @@ export default function HomePage() {
                 <div className="space-y-2">
                   <div className="flex items-center gap-2 text-gold-400 text-xs font-black">
                     <Sparkles className="w-4 h-4" />
-                    <span>Pendidik Inovatif SMP</span>
+                    <span>Guru Pendidikan Pancasila SMP</span>
                   </div>
                   <h3 className="text-xl font-bold text-white">
                     {teacher.name || "Riska Puspita, S.Pd."}
                   </h3>
                   <p className="text-xs text-slate-400 leading-relaxed">
-                    {teacher.school || "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi"} • Penggerak Profil Pelajar Pancasila & Media Ajar Kontekstual
+                    {teacher.school || "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi"} • Fasilitator Pembelajaran Mendalam Kabupaten Bekasi
                   </p>
                 </div>
 
@@ -431,7 +431,7 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4">
             <div>
               <span className="text-xs font-black text-patriot-700 uppercase tracking-wider bg-patriot-50 px-3.5 py-1 rounded-full border border-patriot-200">
-                Wawasan Pembelajaran PPKn
+                Artikel Terbaru
               </span>
               <h2 className="text-2xl sm:text-4xl font-serif font-bold text-slate-950 mt-3">
                 Artikel & Refleksi Guru Terbaru
@@ -514,15 +514,15 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
             <Heart className="w-3.5 h-3.5 fill-gold-400" />
-            <span>Kolaborasi Pendidikan Karakter Bangsa</span>
+            <span>Ngobrol Bareng</span>
           </div>
 
           <h2 className="text-2xl sm:text-4xl font-serif font-bold text-white leading-tight">
-            Ingin Berdiskusi Seputar Media Ajar atau Mengundang Bu Riska?
+            Mau Diskusi atau Mengundang Saya Berbagi?
           </h2>
 
           <p className="text-slate-400 text-xs sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Mari bertukar gagasan untuk kemajuan pendidikan kewarganegaraan siswa SMP. Hubungi langsung melalui kontak resmi WhatsApp atau formulir pesan.
+            Untuk pertanyaan soal media pembelajaran, undangan berbagi praktik baik, atau sekadar bertukar cerita mengajar — hubungi saya lewat WhatsApp atau halaman kontak.
           </p>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3">

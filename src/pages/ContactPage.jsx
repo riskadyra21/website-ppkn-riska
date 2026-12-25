@@ -102,15 +102,15 @@ export default function ContactPage() {
           <div className="max-w-3xl space-y-4 relative z-10">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
               <MessageSquare className="w-3.5 h-3.5" />
-              <span>Pusat Komunikasi & Layanan Informasi</span>
+              <span>Kontak</span>
             </div>
             
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
-              {contact.title || 'Contact / Hubungi Bu Riska'}
+              {contact.title || 'Hubungi Riska'}
             </h1>
             
             <p className="text-slate-300 text-xs sm:text-sm sm:leading-relaxed">
-              {contact.subtitle || 'Punya pertanyaan seputar materi PPKn, modul kurikulum merdeka, atau kerja sama pelatihan guru? Silakan hubungi melalui saluran komunikasi resmi berikut.'}
+              {contact.subtitle || 'Ada pertanyaan soal materi Pendidikan Pancasila, media pembelajaran, atau undangan berbagi praktik baik? Hubungi lewat saluran di bawah ini.'}
             </p>
           </div>
         </div>
@@ -124,10 +124,10 @@ export default function ContactPage() {
             
             <div>
               <h3 className="text-xl font-black text-slate-900">
-                Saluran Komunikasi Resmi
+                Cara Menghubungi Saya
               </h3>
               <p className="text-xs text-slate-500 mt-1">
-                Pilih media komunikasi yang paling nyaman bagi Anda untuk terhubung langsung:
+                Pilih yang paling nyaman:
               </p>
             </div>
 
@@ -144,7 +144,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <h4 className="text-base font-extrabold text-slate-900">WhatsApp Hotline</h4>
+                    <h4 className="text-base font-extrabold text-slate-900">WhatsApp</h4>
                     <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
                       Respon Cepat
                     </span>
@@ -170,7 +170,7 @@ export default function ContactPage() {
                   <Mail className="w-6 h-6 text-gold-400" />
                 </div>
                 <div>
-                  <h4 className="text-base font-extrabold text-slate-900">Surat Elektronik (Email)</h4>
+                  <h4 className="text-base font-extrabold text-slate-900">Email</h4>
                   <p className="text-xs font-semibold text-slate-700 mt-0.5">
                     {contact.email || 'riska.dyra21@gmail.com'}
                   </p>
@@ -233,7 +233,7 @@ export default function ContactPage() {
             {/* School / Location Badge */}
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-3 text-xs text-slate-600">
               <MapPin className="w-5 h-5 text-patriot-600 shrink-0" />
-              <span>Lokasi Pengabdian: <strong>{contact.location || 'SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat'}</strong></span>
+              <span>Sekolah: <strong>{contact.location || 'SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat'}</strong></span>
             </div>
 
           </div>

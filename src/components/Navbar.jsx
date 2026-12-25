@@ -25,7 +25,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Beranda', path: '/' },
     { name: 'Profil Guru', path: '/profil' },
-    { name: 'Bank Soal (Gratis)', path: '/bank-soal' },
+    { name: 'Bank Soal', path: '/bank-soal' },
     { name: 'Produk Digital', path: '/produk' },
     { name: 'Artikel', path: '/artikel' },
     { name: 'Portofolio P5', path: '/portofolio' },

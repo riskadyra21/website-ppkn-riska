@@ -75,15 +75,15 @@ export default function ProductsPage() {
           <div className="max-w-3xl space-y-4 relative z-10">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
               <ShoppingBag className="w-3.5 h-3.5" />
-              <span>Etalase Digital Resmi Guru PPKn</span>
+              <span>Game & Media Siap Print</span>
             </div>
             
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
-              {pageSettings.products?.heroTitle || 'Marketplace Produk Digital Guru PPKn'}
+              {pageSettings.products?.heroTitle || 'Produk Digital untuk Guru'}
             </h1>
             
             <p className="text-slate-300 text-xs sm:text-sm sm:leading-relaxed">
-              {pageSettings.products?.heroSubtitle || 'Koleksi modul ajar 1 tahun lengkap, slide presentasi Canva siap pakai, dan e-book inovasi pembelajaran karya Riska Puspita, S.Pd. untuk mempermudah administrasi mengajar Anda.'}
+              {pageSettings.products?.heroSubtitle || 'Game kartu, board game, dan aplikasi generator soal yang sudah saya pakai sendiri di kelas. File digital siap print, tanpa proyektor dan HP murid.'}
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">

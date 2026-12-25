@@ -65,7 +65,7 @@ export default function ArticlesPage() {
           <div className="max-w-3xl space-y-4 relative z-10">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
               <BookOpen className="w-3.5 h-3.5" />
-              <span>Pojok Literasi & Wawasan PPKn</span>
+              <span>Artikel Pembelajaran</span>
             </div>
             
             <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight">
@@ -73,7 +73,7 @@ export default function ArticlesPage() {
             </h1>
             
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Kumpulan panduan etika berbangsa, kajian materi esensial Kurikulum Merdeka Fase D, serta gagasan inovasi pedagogik yang ditulis langsung oleh <strong>{teacher.name || 'Riska Puspita, S.Pd.'}</strong>.
+              Artikel seputar Pendidikan Pancasila SMP — modul ajar, kokurikuler, Pembelajaran Mendalam, dan jadwal sekolah — ditulis berdasarkan sumber resmi oleh <strong>{teacher.name || 'Riska Puspita, S.Pd.'}</strong>.
             </p>
 
             {/* Author Persona Pill */}
@@ -87,7 +87,7 @@ export default function ArticlesPage() {
               </div>
               <div className="text-xs">
                 <p className="font-bold text-white">{teacher.name || 'Riska Puspita, S.Pd.'}</p>
-                <p className="text-slate-400">{teacher.role || 'Pendidik PPKn SMP & Fasilitator P5'}</p>
+                <p className="text-slate-400">{teacher.role || 'Guru Pendidikan Pancasila SMP'}</p>
               </div>
             </div>
           </div>

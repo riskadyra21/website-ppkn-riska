@@ -32,13 +32,13 @@ export default function PortfolioSection() {
         <div className="text-center max-w-3xl mx-auto mb-14 space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-100 text-gold-900 text-xs font-bold border border-gold-300">
             <Award className="w-3.5 h-3.5 text-gold-700" />
-            <span>Praktik Baik & Inovasi Pembelajaran</span>
+            <span>Karya Saya</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Portofolio Guru & Proyek P5 Nusantara
+            Karya yang Saya Buat Sendiri
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Dokumentasi nyata kegiatan Penguatan Profil Pelajar Pancasila (P5), perangkat ajar Kurikulum Merdeka, serta sertifikasi kompetensi pendidik profesional.
+            Tiga hal yang paling mewakili pekerjaan saya di luar jam mengajar: media interaktif, game kelas, dan menulis.
           </p>
         </div>
 
@@ -58,10 +58,10 @@ export default function PortfolioSection() {
           <div className="flex items-center justify-between mb-6">
             <div>
               <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-                Dokumentasi Proyek P5 (Profil Pelajar Pancasila)
+                Media, Game, dan Tulisan
               </h3>
               <p className="text-xs sm:text-sm text-slate-500 font-medium mt-0.5">
-                Karya nyata kolaboratif siswa SMP binaan Bu Riska Puspita
+                Dibuat dan dipakai sendiri di kelas saya
               </p>
             </div>
           </div>
@@ -96,7 +96,7 @@ export default function PortfolioSection() {
                   <div className="flex items-start gap-2">
                     <Sparkles className="w-4 h-4 text-gold-600 shrink-0 mt-0.5" />
                     <p className="text-xs text-slate-700 font-semibold">
-                      Dampak: {project.impact}
+                      {project.impact}
                     </p>
                   </div>
                   <span className="inline-block text-[11px] font-bold text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
@@ -108,7 +108,8 @@ export default function PortfolioSection() {
           </div>
         </div>
 
-        {/* 2. MODUL AJAR & PERANGKAT PEMBELAJARAN */}
+        {/* 2. MODUL AJAR (hanya tampil bila ada modul asli) */}
+        {portfolioData.modules.length > 0 && (
         <div className="mb-16">
           <div className="flex items-center justify-between mb-6">
             <div>
@@ -167,19 +168,21 @@ export default function PortfolioSection() {
           </div>
         </div>
 
-        {/* 3. SERTIFIKASI & KOMPETENSI GURU */}
+        )}
+
+        {/* 3. PERAN & REKAM PRESTASI */}
         <div className="bg-gradient-to-r from-amber-50/60 via-gold-50/40 to-slate-50 p-6 sm:p-8 rounded-3xl border border-gold-200/80">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
             <div>
               <h3 className="text-lg sm:text-xl font-black text-slate-900">
-                Sertifikasi & Kredensial Pendidik
+                Peran & Rekam Prestasi
               </h3>
               <p className="text-xs text-slate-600 font-medium">
-                Komitmen berkelanjutan Bu Riska dalam meningkatkan mutu pendidikan kewarganegaraan
+                Peran yang sedang saya jalani saat ini
               </p>
             </div>
             <div className="px-3 py-1 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-700">
-              Terverifikasi Nasional
+              Kabupaten Bekasi & Jawa Barat
             </div>
           </div>
 

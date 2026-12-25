@@ -11,13 +11,13 @@ export default function PortfolioPage() {
           <div className="max-w-3xl space-y-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold border border-emerald-400/30">
               <Award className="w-3.5 h-3.5" />
-              <span>Praktik Baik Kurikulum Merdeka</span>
+              <span>Karya & Peran</span>
             </div>
             <h1 className="text-2xl sm:text-4xl font-black text-white">
-              Portofolio Guru & Dokumentasi P5 Nusantara
+              Portofolio & Karya
             </h1>
             <p className="text-emerald-100/90 text-xs sm:text-sm leading-relaxed">
-              Kumpulan dokumentasi proyek Penguatan Profil Pelajar Pancasila siswa, modul ajar terverifikasi yang dapat dipelajari bebas, dan inovasi pendidikan bersama Riska Puspita, S.Pd.
+              Media interaktif, game pembelajaran, dan tulisan yang benar-benar saya buat dan pakai — bukan daftar pajangan.
             </p>
           </div>
         </div>

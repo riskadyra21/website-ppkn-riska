@@ -68,7 +68,7 @@ export default function QuestionBankPage() {
           <div className="max-w-3xl space-y-4 relative z-10">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Portal Berbagi Perangkat Evaluasi Guru</span>
+              <span>Soal Buatan Sendiri</span>
             </div>
             
             <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
@@ -82,13 +82,13 @@ export default function QuestionBankPage() {
             {/* Marketplace Highlights */}
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-300">
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> 100% Gratis Tanpa Biaya
+                <Check className="w-4 h-4 text-emerald-400" /> Disusun untuk Kelas Saya Sendiri
               </span>
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> Format Word (.docx) Siap Edit
+                <Check className="w-4 h-4 text-emerald-400" /> Format Word (.docx)
               </span>
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Check className="w-4 h-4 text-emerald-400" /> Kurikulum Merdeka Fase D
+                <Check className="w-4 h-4 text-emerald-400" /> Fase D (Kelas 7–9)
               </span>
             </div>
           </div>
@@ -98,6 +98,7 @@ export default function QuestionBankPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
         {/* Marketplace Search & Filter Bar */}
+        {downloadItems.length > 0 && (
         <div className="bg-white p-4 sm:p-5 rounded-3xl border border-slate-200 shadow-soft flex flex-col md:flex-row gap-4 items-center justify-between">
           
           {/* Search Box */}
@@ -147,6 +148,23 @@ export default function QuestionBankPage() {
           </div>
 
         </div>
+
+        )}
+
+        {/* Keadaan kosong: berkas soal belum disiapkan */}
+        {downloadItems.length === 0 && (
+          <div className="bg-white rounded-3xl border border-slate-200 shadow-soft p-8 sm:p-12 text-center space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-slate-900">File soalnya sedang saya siapkan</h2>
+            <p className="text-sm text-slate-600 leading-relaxed max-w-xl mx-auto">
+              Saya belum mengunggah berkas bank soal di halaman ini, jadi tidak ada yang bisa diunduh untuk sementara.
+              Sambil menunggu, silakan baca artikel pembelajaran saya atau lihat game kelas siap print di halaman Produk.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <a href="/artikel" className="px-6 py-3 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-bold">Baca Artikel</a>
+              <a href="/produk" className="px-6 py-3 rounded-full bg-white border-2 border-slate-900 text-slate-900 text-xs sm:text-sm font-bold">Lihat Produk</a>
+            </div>
+          </div>
+        )}
 
         {/* Marketplace Grid of Products */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

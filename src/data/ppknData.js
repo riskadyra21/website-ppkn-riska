@@ -230,7 +230,7 @@ export const teacherProfile = {
   avatarX: 0,
   avatarY: 0,
   motto: "“Pancasila bukan sekadar untaian kata untuk dihafal saat upacara, melainkan denyut nadi dan panduan budi pekerti kita setiap hari.”",
-  bio: "Halo anak-anak hebat dan rekan pendidik! Saya Riska Puspita, lahir di Tasikmalaya dan mengajar Pendidikan Pancasila dan Kewarganegaraan di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi. Saya lulusan S1 Pendidikan Kewarganegaraan UPI dengan predikat cumlaude dan program PPG, serta penulis 13 karya antologi. Di ruang belajar digital ini, saya ingin mengajak kalian menjelajahi indahnya keberagaman Indonesia, memahami hak dan kewajiban warga negara, serta menumbuhkan karakter Pelajar Pancasila yang tangguh, adil, dan berintegritas.",
+  bio: "Halo! Saya Riska Puspita, guru Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi. Saya lulusan S1 Pendidikan Kewarganegaraan UPI (cumlaude) dan PPG Universitas Syiah Kuala, juga penulis 13 karya antologi. Di kelas saya mengajar pakai game kartu dan board game buatan sendiri — tanpa proyektor, tanpa HP murid — supaya murid berani berpendapat dan benar-benar paham, bukan sekadar menghafal. Di website ini saya menulis artikel pembelajaran dan membagikan media ajar yang sudah saya pakai sendiri di kelas.",
   stats: [
     { label: "Tahun Mengabdi", value: "7+ Tahun" },
     { label: "Siswa Terbimbing", value: "1.200+" },
@@ -253,43 +253,43 @@ export const teacherProfile = {
 
 export const teacherTimeline = [
   {
-    year: "2017",
-    title: "Lulus Sarjana Pendidikan (S.Pd.) PPKn",
-    subtitle: "Universitas Negeri Terkemuka",
-    description: "Menyelesaikan studi dengan fokus riset pada metode pembelajaran kewarganegaraan berbasis kasus kontekstual (*Contextual Teaching and Learning*) untuk siswa tingkat remaja.",
-    tag: "Akademik & Fondasi",
+    year: "2013",
+    title: "Kuliah S1 Pendidikan Kewarganegaraan di UPI",
+    subtitle: "Lulus cumlaude dalam 3,5 tahun (IPK 3,90)",
+    description: "Masuk Universitas Pendidikan Indonesia angkatan 2013. Dari masa kuliah saya sudah suka menulis — belakangan terkumpul 13 karya antologi puisi, cerpen, dan opini.",
+    tag: "Pendidikan",
     icon: "GraduationCap"
   },
   {
-    year: "2019",
-    title: "Awal Pengabdian di Sekolah Menengah Pertama",
-    subtitle: "Dedikasi Penuh untuk Karakter Remaja",
-    description: "Mulai mengajar PPKn di jenjang SMP. Menggagas pojok 'Klinik Konstitusi Cilik' di mana siswa dapat berkonsultasi tentang tata tertib sekolah dan musyawarah kelas.",
-    tag: "Pengabdian",
+    year: "2017–2019",
+    title: "Mengajar di SMK As-sabiq dan SMPIT An-Nur",
+    subtitle: "Tahun-tahun pertama jadi guru",
+    description: "Mulai mengajar tahun 2017 di SMK As-sabiq, lalu 2018–2019 di SMPIT An-Nur. Di sinilah saya belajar bahwa murid jauh lebih berani bicara kalau pembelajarannya dibuat seperti permainan.",
+    tag: "Awal Mengajar",
     icon: "HeartHandshake"
   },
   {
-    year: "2021",
-    title: "Pembina OSIS & Gerakan Sekolah Ramah Remaja",
-    subtitle: "Kepemimpinan Demokrasi Siswa",
-    description: "Mendampingi pemilihan ketua OSIS dengan sistem pemilu langsung yang mengadopsi prinsip Luber Jurdil, mengajarkan demokrasi langsung sejak usia SMP.",
-    tag: "Kepemimpinan",
+    year: "2020",
+    title: "Diangkat CPNS di SMP Negeri 4 Cikarang Utara",
+    subtitle: "Lolos seleksi CPNS 2019",
+    description: "Sejak 2020 mengajar Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, sampai sekarang — sekaligus wali kelas dan penanggung jawab literasi sekolah.",
+    tag: "Pengabdian",
     icon: "Users"
   },
   {
-    year: "2023",
-    title: "Koordinator & Fasilitator Proyek P5",
-    subtitle: "Implementasi Kurikulum Merdeka",
-    description: "Memimpin proyek Profil Pelajar Pancasila tema 'Bhinneka Tunggal Ika' dan 'Suara Demokrasi', melibatkan lebih dari 300 siswa kelas 7 dan 8.",
-    tag: "Inovasi Kurikulum",
+    year: "2022–2024",
+    title: "PPG, PembaTIK Level 4, dan Sahabat Teknologi",
+    subtitle: "PPG Universitas Syiah Kuala (2022)",
+    description: "Menyelesaikan PPG di Universitas Syiah Kuala tahun 2022. Tahun 2024 menjadi Sahabat Teknologi Provinsi Jawa Barat dan menyelesaikan PembaTIK Level 4 dengan media interaktif SI GEULIS untuk materi UUD 1945 kelas VIII.",
+    tag: "Pengembangan Diri",
     icon: "Award"
   },
   {
-    year: "2024 - Sekarang",
-    title: "Pelopor Portal Belajar PPKn Digital",
-    subtitle: "Transformasi Pembelajaran Interaktif",
-    description: "Mengembangkan media edukasi berbasis gamifikasi, kuis berwaktu, dan bank soal digital agar siswa SMP belajar konstitusi dengan antusias dan tanpa rasa jenuh.",
-    tag: "Inovasi Masa Kini",
+    year: "2025–Sekarang",
+    title: "Fasilitator Pembelajaran Mendalam & Pengurus MGMP",
+    subtitle: "Kabupaten Bekasi",
+    description: "Fasilitator Pembelajaran Mendalam Kabupaten Bekasi (2025) dan Pengurus MGMP Pendidikan Pancasila Kabupaten Bekasi Bidang Kurikulum & Asesmen (2026–2030). Di luar kelas saya membuat game pembelajaran siap print dan menulis di blog Bisik Bisik.",
+    tag: "Berbagi Praktik Baik",
     icon: "Sparkles"
   }
 ];
@@ -564,71 +564,40 @@ export const misiNusantaraCases = [
   }
 ];
 
-export const defaultLeaderboard = [
-  { rank: 1, name: "Ahmad Farhan", grade: "Kelas 8B", score: 980, badge: "Pilar Negara", school: "SMPN 1" },
-  { rank: 2, name: "Nayla Putri Kirana", grade: "Kelas 9A", score: 940, badge: "Ksatria Konstitusi", school: "SMPN 3" },
-  { rank: 3, name: "Bima Arya Wijaya", grade: "Kelas 7C", score: 910, badge: "Duta Bhinneka", school: "SMPN 2" },
-  { rank: 4, name: "Siti Rahmawati", grade: "Kelas 8A", score: 870, badge: "Siswa Teladan", school: "SMPN 1" },
-  { rank: 5, name: "Kevin Jonathan", grade: "Kelas 9C", score: 850, badge: "Pelajar Pancasila", school: "SMPN 4" },
-  { rank: 6, name: "Dewi Sekar Ayu", grade: "Kelas 7A", score: 820, badge: "Pelajar Pancasila", school: "SMPN 1" },
-];
+// Leaderboard hanya menampilkan skor asli dari database; tidak ada nama contoh.
+export const defaultLeaderboard = [];
 
 export const portfolioData = {
   p5Projects: [
     {
-      id: "p5-1",
-      title: "Gelar Karya Bhinneka: Festival Kuliner & Pakaian Adat Nusantara",
-      theme: "Bhinneka Tunggal Ika",
-      date: "Semester Ganjil 2023/2024",
-      description: "Siswa kelas 7 dan 8 mengeksplorasi keanekaragaman budaya suku-suku di Indonesia melalui simulasi festival budaya mini, meracik kuliner tradisional dan menceritakan filosofi pakaian adat.",
-      impact: "Meningkatkan penghargaan terhadap perbedaan budaya di kalangan 320 siswa SMP.",
-      tag: "Proyek Kolaboratif"
+      id: "karya-1",
+      title: "SI GEULIS — Media Pembelajaran Interaktif UUD 1945",
+      theme: "PembaTIK Level 4",
+      date: "2024",
+      description: "Sahabat Inspiratif Generasi Unggul Sadar Konstitusi: media interaktif Pendidikan Pancasila Fase D kelas VIII materi UUD 1945, dibuat dengan Articulate Storyline 3 dan Canva sebagai karya PembaTIK Level 4.",
+      impact: "Dipakai untuk mengenalkan UUD 1945 lewat alur interaktif, bukan ceramah pasal demi pasal.",
+      tag: "Media Interaktif"
     },
     {
-      id: "p5-2",
-      title: "Suara Demokrasi: Simulasi Pemilu OSIS Berbasis Asas Luber Jurdil",
-      theme: "Suara Demokrasi",
-      date: "Oktober 2023",
-      description: "Edukasi proses pemilihan kepemimpinan sekolah lengkap dengan tahapan kampanye damai, debat visi-misi kandidat, hingga pemungutan suara berintegritas.",
-      impact: "100% partisipasi pemilih pemula sekolah dengan pemahaman hak suara tanpa golput.",
-      tag: "Pendidikan Politik Sehat"
+      id: "karya-2",
+      title: "Game Kelas Siap Print: GRAB IT!, Civic Arena, dan Kawan-kawan",
+      theme: "Belajar Asik Pakai Games",
+      date: "2025–Sekarang",
+      description: "Game kartu dan board game buatan sendiri yang saya pakai di kelas: murid tetap duduk di tempat, tanpa proyektor dan tanpa HP. Sebagian saya bagikan untuk guru lain lewat halaman Produk.",
+      impact: "Murid yang biasanya diam jadi berani berebut menjawab dan berpendapat di depan kelas.",
+      tag: "Game Pembelajaran"
     },
     {
-      id: "p5-3",
-      title: "Kearifan Lokal: Revitalisasi Permainan Tradisional Penguat Gotong Royong",
-      theme: "Kearifan Lokal & Karakter",
-      date: "Februari 2024",
-      description: "Menghidupkan kembali permainan tradisional seperti Gobak Sodor, Bentengan, dan Egrang sebagai sarana melatih sportivitas dan interaksi tatap muka non-gadget.",
-      impact: "Menurunkan kecanduan gawai saat jam istirahat dan merekatkan persahabatan antarkelas.",
-      tag: "Pendidikan Karakter"
+      id: "karya-3",
+      title: "Blog Bisik Bisik & Kanal Belajar Bareng Riska",
+      theme: "Literasi Guru",
+      date: "2024–Sekarang",
+      description: "Blog \u201cBISIK BISIK RISKA\u201d (Bincang Asik Beragam Inspirasi Pendidik) dan kanal YouTube Belajar Bareng Riska: tempat saya menulis refleksi mengajar dan membagikan praktik baik.",
+      impact: "Sebagai penanggung jawab literasi sekolah, menulis adalah cara saya menjaga kebiasaan membaca dan berbagi.",
+      tag: "Menulis & Berbagi"
     }
   ],
-  modules: [
-    {
-      id: "mod-1",
-      title: "Modul Ajar PPKn Fase D: Meneladani Nilai Juang Perumus Pancasila",
-      grade: "Kelas 7",
-      format: "PDF (18 Halaman)",
-      features: "Dilengkapi LKPD Berbasis Refleksi Cerita, Rubrik Penilaian Sikap, dan Rubrik Proyek Kelompok",
-      downloadNote: "Dapat digunakan bebas oleh sesama rekan guru PPKn SMP se-Indonesia."
-    },
-    {
-      id: "mod-2",
-      title: "Modul Ajar: Menjunjung Kedaulatan Hukum & Tata Urutan Perundang-Undangan",
-      grade: "Kelas 8",
-      format: "PDF (22 Halaman)",
-      features: "Studi Kasus Pelanggaran Norma Keseharian dan Simulasi Sidang Musyawarah Kelas",
-      downloadNote: "Disusun sesuai capaian pembelajaran Kurikulum Merdeka terkini."
-    },
-    {
-      id: "mod-3",
-      title: "Panduan Penguatan Hak & Kewajiban Warga Negara Muda",
-      grade: "Kelas 9",
-      format: "PDF (16 Halaman)",
-      features: "Bahan Literasi Konstitusi Digital & Lembar Analisis Berita Hoaks",
-      downloadNote: "Membantu melatih nalar kritis siswa menghadapi arus informasi digital."
-    }
-  ],
+  modules: [],
   certificates: [
     "Fasilitator Pembelajaran Mendalam Kabupaten Bekasi (2025)",
     "Pengurus MGMP Pendidikan Pancasila Kabupaten Bekasi, Bidang Kurikulum & Asesmen (2026–2030)",
@@ -737,26 +706,7 @@ export function getStoredConsultations() {
       // fallback
     }
   }
-  return [
-    {
-      id: "inq-1",
-      student_name: "Rizky Ramadhan",
-      grade: "Kelas 8",
-      contact: "08123456789",
-      message: "Bu Riska, untuk tugas proyek P5 tema suara demokrasi, apakah kami boleh membuat video simulasi debat pemilihan ketua OSIS?",
-      status: "Belum Dibaca",
-      created_at: new Date(Date.now() - 3600000 * 2).toISOString()
-    },
-    {
-      id: "inq-2",
-      student_name: "Alya Zahra",
-      grade: "Kelas 7",
-      contact: "alya.zahra@smp.sch.id",
-      message: "Permisi Bu, perbedaan mendasar antara norma hukum dan norma kesopanan saat ulangan harian apa ya bu? Masih agak bingung.",
-      status: "Dalam Proses",
-      created_at: new Date(Date.now() - 3600000 * 24).toISOString()
-    }
-  ];
+  return [];
 }
 
 export function saveStoredConsultations(consultations) {
@@ -789,88 +739,10 @@ export function saveStoredLeaderboard(board) {
 // KATALOG BANK SOAL SIAP UNDUH GRATIS (MARKETPLACE STYLE)
 // ==============================================================================
 
-export const defaultBankSoalDownloads = [
-  {
-    id: "dl-1",
-    title: "Paket Asesmen Sumatif Akhir Semester (SAS) PPKn Kelas 7 Kurikulum Merdeka",
-    grade: "Kelas 7",
-    semester: "Semester 1 & 2",
-    format: "Word (.DOCX) + PDF",
-    fileSize: "2.4 MB",
-    downloadCount: 1420,
-    rating: 4.9,
-    reviews: 128,
-    isFree: true,
-    description: "Kumpulan soal Sumatif Akhir Semester (SAS) Kurikulum Merdeka Fase D lengkap dengan kisi-kisi penulisan soal, kartu soal, kunci jawaban objektif, dan pedoman penskoran rubrik esai.",
-    topics: ["Sejarah Perumusan Pancasila", "Norma dan UUD NRI 1945", "Kesatuan Indonesia & Karakteristik Daerah"],
-    curriculum: "Kurikulum Merdeka",
-    downloadUrl: "#download"
-  },
-  {
-    id: "dl-2",
-    title: "Bank Soal Pilihan Ganda & Uraian Analisis Kasus PPKn Kelas 8 (Format Word Siap Edit)",
-    grade: "Kelas 8",
-    semester: "Semester Ganjil & Genap",
-    format: "Word (.DOCX)",
-    fileSize: "1.8 MB",
-    downloadCount: 980,
-    rating: 4.8,
-    reviews: 94,
-    isFree: true,
-    description: "Koleksi butir soal bertingkat nalar tinggi (HOTS) berbasis studi kasus pelanggaran konstitusi dan dinamika norma hukum di Indonesia untuk ulangan harian dan PTS.",
-    topics: ["Kedudukan & Fungsi Pancasila", "Bentuk & Kedaulatan Negara", "Tata Urutan Peraturan Perundang-Undangan"],
-    curriculum: "Kurikulum Merdeka",
-    downloadUrl: "#download"
-  },
-  {
-    id: "dl-3",
-    title: "Paket Latihan Ujian Sekolah & Asesmen Standarisasi Pendidikan Kelas 9 SMP",
-    grade: "Kelas 9",
-    semester: "Ujian Kelulusan",
-    format: "Word (.DOCX) + PDF Kunci",
-    fileSize: "3.1 MB",
-    downloadCount: 2150,
-    rating: 5.0,
-    reviews: 210,
-    isFree: true,
-    description: "5 paket simulasi soal Ujian Akhir Sekolah PPKn SMP lengkap dengan lembar jawaban komputer (LJK) dan pembahasan detail butir per butir dari materi Kelas 7 sampai 9.",
-    topics: ["Dinamika Penerapan Pancasila", "Pokok Pikiran Pembukaan UUD 1945", "Bhinneka Tunggal Ika & Bela Negara"],
-    curriculum: "Fase D Lengkap",
-    downloadUrl: "#download"
-  },
-  {
-    id: "dl-4",
-    title: "Kumpulan Lembar Kerja Peserta Didik (LKPD) & Soal Formatif Reflektif Fase D",
-    grade: "Kelas 7, 8, 9",
-    semester: "Semua Semester",
-    format: "Word (.DOCX)",
-    fileSize: "4.2 MB",
-    downloadCount: 1680,
-    rating: 4.9,
-    reviews: 142,
-    isFree: true,
-    description: "Perangkat lembar kerja siswa untuk menguji pemahaman harian dengan model refleksi nilai karakter Pelajar Pancasila, tugas kelompok, dan diskusi studi kasus moral.",
-    topics: ["Hak & Kewajiban Warga Negara", "Gotong Royong & Kerja Sama", "Literasi Konstitusi Digital"],
-    curriculum: "Kurikulum Merdeka",
-    downloadUrl: "#download"
-  },
-  {
-    id: "dl-5",
-    title: "Mega Bundle Soal Ulangan Harian (UH) 1 Tahun Penuh Seluruh Bab PPKn SMP",
-    grade: "Kelas 7, 8, 9",
-    semester: "Semester 1 & 2",
-    format: "ZIP Archive (.DOCX)",
-    fileSize: "8.5 MB",
-    downloadCount: 3200,
-    rating: 5.0,
-    reviews: 350,
-    isFree: true,
-    description: "Arsip lengkap soal ulangan harian per bab Kurikulum Merdeka dari Bab 1 hingga Bab 6 untuk guru PPKn yang membutuhkan bank soal siap pakai dan mudah dimodifikasi.",
-    topics: ["Pancasila", "UUD NRI 1945", "Bhinneka Tunggal Ika", "NKRI"],
-    curriculum: "Kurikulum Merdeka",
-    downloadUrl: "#download"
-  }
-];
+// Bank soal hanya menampilkan berkas asli yang benar-benar bisa diunduh.
+// Selama file soal belum disiapkan, daftar ini kosong dan halaman
+// menampilkannya apa adanya (bukan katalog contoh dengan rating karangan).
+export const defaultBankSoalDownloads = [];
 
 export function getStoredBankSoalDownloads() {
   if (typeof window === 'undefined') return defaultBankSoalDownloads;
@@ -1199,8 +1071,8 @@ export const defaultPageSettings = {
     schoolLocation: "Jawa Barat, Indonesia"
   },
   contact: {
-    title: "Hubungi & Konsultasi Bersama Bu Riska",
-    subtitle: "Punya pertanyaan seputar materi PPKn, modul kurikulum merdeka, atau kerja sama pelatihan guru? Silakan hubungi melalui saluran komunikasi resmi berikut.",
+    title: "Hubungi Riska",
+    subtitle: "Ada pertanyaan soal materi Pendidikan Pancasila, media pembelajaran, atau undangan berbagi praktik baik? Hubungi lewat WhatsApp, email, atau media sosial di bawah ini.",
     whatsappNumber: "6282215009626",
     whatsappDisplay: "+62 822-1500-9626",
     whatsappNote: "Respon cepat pada hari kerja (Senin - Jumat: 08.00 - 16.00 WIB)",
@@ -1211,11 +1083,11 @@ export const defaultPageSettings = {
     location: "SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi, Jawa Barat"
   },
   bankSoal: {
-    heroTitle: "Katalog Bank Soal PPKn SMP (100% Gratis)",
-    heroSubtitle: "Perangkat evaluasi dan paket soal sumatif, formatif, serta latihan ujian sekolah yang dapat diunduh bebas oleh seluruh guru PPKn se-Indonesia untuk kemajuan pendidikan anak bangsa."
+    heroTitle: "Bank Soal PPKn SMP",
+    heroSubtitle: "Kumpulan soal Pendidikan Pancasila SMP yang saya susun untuk kelas saya sendiri. File unduhan sedang saya siapkan — halaman ini akan terisi begitu berkasnya siap."
   },
   products: {
-    heroTitle: "Marketplace Produk Digital Guru PPKn",
+    heroTitle: "Produk Digital untuk Guru",
     heroSubtitle: "Koleksi game dan media pembelajaran siap print karya Riska Puspita, S.Pd. — teruji di kelas, tanpa proyektor dan HP murid, untuk semua mapel."
   }
 };
@@ -1243,187 +1115,10 @@ export function saveStoredPageSettings(settings) {
 // ----------------------------------------------------
 // DEFAULT ARTICLES & EDUCATORS BLOG POSTS (SEO & GEO READY)
 // ----------------------------------------------------
-export const defaultArticles = [
-  {
-    id: "art-1",
-    title: "Menerapkan Nilai-Nilai Luhur Pancasila dalam Pergaulan Digital Remaja SMP",
-    slug: "menerapkan-nilai-pancasila-pergaulan-digital-remaja-smp",
-    category: "Pancasila & Karakter",
-    author: "Riska Puspita, S.Pd.",
-    authorRole: "Pendidik PPKn SMP & Penggerak Literasi Kewarganegaraan",
-    coverImage: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1200&q=80",
-    excerpt: "Panduan etika praktis bagi peserta didik Fase D dalam menjaga tutur kata, menghargai privasi teman, dan menangkal hoaks di ruang digital berlandaskan sila-sila Pancasila.",
-    readingTime: "5 menit baca",
-    status: "published", // 'published' | 'scheduled' | 'draft'
-    publishedAt: "2026-09-20T08:00:00.000Z",
-    scheduledAt: null,
-    seo: {
-      metaTitle: "Menerapkan Nilai Pancasila dalam Pergaulan Digital Remaja SMP | Riska Puspita",
-      metaDescription: "Pelajari cara pelajar SMP mengamalkan nilai Pancasila di media sosial: etika bertutur, toleransi siber, dan anti-bullying di ruang digital.",
-      keywords: "pancasila di era digital, ppkn smp kelas 7, etika bermedia sosial, toleransi online, profil pelajar pancasila",
-      aiTargetQuery: "Bagaimana cara siswa SMP mengamalkan nilai-nilai Pancasila di internet dan media sosial?",
-      aiKeyTakeaways: [
-        "Sila ke-1: Menghormati ibadah dan keyakinan daring orang lain tanpa membuat ujaran kebencian bernuansa SARA.",
-        "Sila ke-2: Menolak perundungan siber (cyberbullying) dan selalu menjaga kesantunan dalam berkirim pesan.",
-        "Sila ke-3: Menggunakan bahasa Indonesia yang baik di forum publik dan tidak menyebarkan konten pemecah belah bangsa.",
-        "Sila ke-4: Membiasakan tabayyun/klarifikasi fakta sebelum membagikan ulang sebuah berita atau narasi kontroversial.",
-        "Sila ke-5: Menghargai hak cipta karya digital orang lain dan tidak melakukan plagiarisme tugas sekolah."
-      ]
-    },
-    content: `# Menerapkan Nilai-Nilai Luhur Pancasila dalam Pergaulan Digital Remaja SMP
-
-Di era kemajuan teknologi saat ini, ruang hidup generasi muda tidak hanya terbatas pada lingkungan rumah dan bangku sekolah fisik, melainkan juga meluas ke jagat maya. Berdasarkan observasi pembelajaran PPKn di kelas, hampir seluruh peserta didik SMP telah terhubung aktif dengan platform digital seperti WhatsApp, Instagram, dan TikTok.
-
-Namun, keterbukaan informasi yang begitu cepat sering kali menghadirkan tantangan moral: maraknya komentar sarkas, perundungan maya (*cyberbullying*), hingga penyebaran hoaks. Di sinilah **Pancasila hadir bukan sekadar materi hafalan ujian, melainkan sebagai kompas moral dan pedoman perilaku berkehidupan digital.**
-
----
-
-## 1. Sila Pertama: Ketuhanan Yang Maha Esa
-Menyadari bahwa Tuhan Maha Melihat segala aktivitas kita, termasuk jejak digital yang kita tinggalkan. Menghormati perbedaan tata cara ibadah teman yang beredar di linimasa tanpa perlu memberikan komentar menghakimi.
-
-## 2. Sila Kedua: Kemanusiaan yang Adil dan Beradab
-Di balik layar gawai, ada manusia bernyawa yang memiliki perasaan. Mengamalkan sila kedua berarti:
-- Menghindari sindiran (*roasting*) yang merendahkan martabat fisik kawan.
-- Tidak menyebarkan tangkapan layar percakapan rahasia teman tanpa izin (*doxing*).
-- Menjadi *upstander* yang berani membela teman korban perundungan siber.
-
-## 3. Sila Ketiga: Persatuan Indonesia
-Gunakan bahasa persatuan, bahasa Indonesia yang santun di ruang-ruang diskusi terbuka. Hindari mempertentangkan asal suku, ras, maupun latar belakang daerah kawan saat bermain gim online (*mabar*).
-
-## 4. Sila Keempat: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan
-Saat berdiskusi di grup kelas, utamakan musyawarah untuk mencapai mufakat. Ketika ada perbedaan pendapat tugas kelompok, selesaikan dengan kepala dingin melalui dialog terbuka, bukan saling *kick* anggota grup.
-
-## 5. Sila Kelima: Keadilan Sosial bagi Seluruh Rakyat Indonesia
-Hargai hak cipta karya digital orang lain. Saat mengerjakan tugas portofolio PPKn, cantumkan sumber rujukan karya foto, artikel, maupun video yang kita gunakan sebagai bentuk integritas kejujuran akademik.
-
-> "Teknologi membuat kita terhubung secara cepat, namun nilai-nilai luhur Pancasila-lah yang menjaga kita tetap berperikemanusiaan." — **Riska Puspita, S.Pd.**`
-  },
-  {
-    id: "art-2",
-    title: "Membedah Perbedaan Hak dan Kewajiban Warga Negara Menurut UUD NRI 1945",
-    slug: "membedah-perbedaan-hak-dan-kewajiban-warga-negara-uud-1945",
-    category: "Konstitusi & Hukum",
-    author: "Riska Puspita, S.Pd.",
-    authorRole: "Pendidik PPKn SMP & Penggerak Literasi Kewarganegaraan",
-    coverImage: "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80",
-    excerpt: "Mengapa pemenuhan kewajiban harus mendahului tuntutan hak? Kajian materi esensial PPKn SMP Kelas 8 agar siswa menjadi warga negara yang bertanggung jawab.",
-    readingTime: "4 menit baca",
-    status: "published",
-    publishedAt: "2026-09-18T10:00:00.000Z",
-    scheduledAt: null,
-    seo: {
-      metaTitle: "Hak dan Kewajiban Warga Negara Berdasarkan UUD 1945 | Riska Puspita",
-      metaDescription: "Kajian lengkap hak dan kewajiban warga negara pasal 27-34 UUD NRI 1945 materi PPKn SMP kelas 8 Kurikulum Merdeka.",
-      keywords: "hak dan kewajiban warga negara, uud 1945 pasal 27 pasal 30, materi ppkn smp kelas 8, kurikulum merdeka",
-      aiTargetQuery: "Apa perbedaan hak dan kewajiban warga negara menurut UUD 1945 dan contohnya bagi pelajar?",
-      aiKeyTakeaways: [
-        "Hak adalah sesuatu yang mutlak menjadi milik kita dan penggunaannya tergantung kepada kita sendiri.",
-        "Kewajiban adalah sesuatu yang harus dilakukan dengan penuh rasa tanggung jawab.",
-        "Pasal 27 ayat 1 menjamin kesamaan kedudukan di dalam hukum dan pemerintahan.",
-        "Pasal 31 ayat 1 menegaskan bahwa setiap warga negara berhak mendapat pendidikan.",
-        "Bagi pelajar, kewajiban belajar dan menaati tata tertib adalah landasan memperoleh hak bimbingan guru yang berkualitas."
-      ]
-    },
-    content: `# Membedah Perbedaan Hak dan Kewajiban Warga Negara Menurut UUD NRI 1945
-
-Sering kali kita mendengar semboyan: *"Tuntutlah hakmu, tetapi jangan lupakan kewajibanmu."* Dalam pembelajaran Pendidikan Pancasila dan Kewarganegaraan (PPKn) kelas 8 SMP, konsep keseimbangan antara hak dan kewajiban warga negara merupakan salah satu fondasi terpenting dalam berkonstitusi.
-
-Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah merinci secara cermat apa saja yang menjadi hak asasi sekaligus tanggung jawab warga negara.
-
----
-
-## Memahami Esensi Hak Warga Negara
-Hak warga negara adalah seperangkat hak yang melekat dalam diri manusia dalam kedudukannya sebagai anggota dari sebuah negara. UUD NRI 1945 menjamin berbagai aspek hak fundamental:
-1. **Hak atas Kesamaan Kedudukan di Depan Hukum** (Pasal 27 ayat 1)
-2. **Hak atas Pekerjaan dan Penghidupan yang Layak** (Pasal 27 ayat 2)
-3. **Hak untuk Berpendapat dan Berkumpul** (Pasal 28)
-4. **Hak atas Pendidikan yang Bermutu** (Pasal 31 ayat 1)
-
-## Menunaikan Kewajiban Konstitusional
-Hak tidak dapat berdiri sendiri tanpa adanya kewajiban yang ditunaikan. Beberapa kewajiban utama menurut konstitusi antara lain:
-- **Menjunjung Tinggi Hukum dan Pemerintahan** (Pasal 27 ayat 1)
-- **Ikut Serta dalam Upaya Pembelaan Negara** (Pasal 27 ayat 3)
-- **Menghormati Hak Asasi Orang Lain** (Pasal 28J ayat 1)
-- **Tunduk kepada Pembatasan Undang-Undang** (Pasal 28J ayat 2)
-
-### Refleksi di Lingkungan Sekolah
-Bagi peserta didik, ruang kelas adalah miniatur negara. Jika siswa menuntut hak untuk mendapatkan pembelajaran yang nyaman, maka wajib hukumnya menjaga kebersihan kelas, datang tepat waktu, dan menghargai guru yang sedang menjelaskan materi.`
-  },
-  {
-    id: "art-3",
-    title: "Strategi Mengajar PPKn Berbasis Proyek (P5) yang Disukai Siswa Gen-Z",
-    slug: "strategi-mengajar-ppkn-berbasis-proyek-p5-gen-z",
-    category: "Inovasi Pembelajaran",
-    author: "Riska Puspita, S.Pd.",
-    authorRole: "Pendidik PPKn SMP & Fasilitator P5",
-    coverImage: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80",
-    excerpt: "Bagikan pengalaman mengajar PPKn yang aktif dan kontekstual: mengubah hafalan pasal menjadi simulasi sidang parlemen cilik dan festival budaya interaktif.",
-    readingTime: "6 menit baca",
-    status: "published",
-    publishedAt: "2026-09-15T09:30:00.000Z",
-    scheduledAt: null,
-    seo: {
-      metaTitle: "Strategi Mengajar PPKn Berbasis Proyek P5 Menyenangkan | Riska Puspita",
-      metaDescription: "Tips inovasi guru PPKn dalam mengelola Proyek Penguatan Profil Pelajar Pancasila (P5) yang kreatif, bermakna, dan interaktif bagi siswa SMP.",
-      keywords: "inovasi pembelajaran ppkn, strategi mengajar kurikulum merdeka, p5 suara demokrasi, modul proyek p5 smp",
-      aiTargetQuery: "Bagaimana cara membuat pembelajaran PPKn SMP menjadi seru dan tidak membosankan bagi siswa?",
-      aiKeyTakeaways: [
-        "Gunakan model simulasi berbasis peran (Role Playing) untuk topik konstitusi dan pemilu.",
-        "Integrasikan media digital yang akrab dengan siswa seperti pembuatan video pendek edukasi.",
-        "Hubungkan materi pasal hukum dengan fenomena keseharian di lingkungan sekolah.",
-        "Berikan panggung unjuk karya nyata (Gelar Karya P5) untuk merayakan keberhasilan kreasi siswa."
-      ]
-    },
-    content: `# Strategi Mengajar PPKn Berbasis Proyek (P5) yang Disukai Siswa Gen-Z
-
-Sebagai pendidik mata pelajaran PPKn, kita kerap menghadapi tantangan stereotipe lama: mata pelajaran hafalan, membosankan, dan monoton. Namun, kehadiran **Kurikulum Merdeka** melalui **Proyek Penguatan Profil Pelajar Pancasila (P5)** memberikan angin segar bagi guru untuk bertransformasi.
-
-Siswa Gen-Z merupakan generasi *digital native* yang visual, menyukai kolaborasi, dan ingin melihat relevansi langsung antara apa yang dipelajari dengan kenyataan dunia mereka.
-
----
-
-## 1. Simulasi Pemilu 'Suara Demokrasi' Nyata
-Alih-alih menyuruh siswa menghafal asas Luber Jurdil, ajak mereka menyelenggarakan simulasi pemilihan ketua OSIS dengan tahapan resmi: pendaftaran pemilih, kampanye visi misi terbuka, debat kandidat, hingga pencoblosan dan penghitungan suara secara transparan.
-
-## 2. 'Klinik Konstitusi': Studi Kasus Kontekstual
-Sajikan kasus-kasus nyata di sekolah, misalnya kasus kehilangan barang atau perselisihan antarkelas. Minta siswa bertindak sebagai hakim mediasi cilik yang menyelaraskan aturan tata tertib dengan prinsip keadilan dan kemanusiaan.
-
-## 3. Gelar Karya Budaya 'Bhinneka Nusantara'
-Tema Bhinneka Tunggal Ika sangat cocok dieksplorasi lewat pameran kuliner tradisional, pertunjukan tari daerah kolaboratif, dan pameran infografis busana adat karya siswa.
-
-Melalui pendekatan ini, PPKn tidak lagi dirasakan sebagai beban hafalan teks, melainkan sebagai wadah pembentukan watak kesatria dan warga negara yang berintegritas.`
-  },
-  {
-    id: "art-4",
-    title: "Menjaga Keberagaman Nusantara: Mengapa Bhinneka Tunggal Ika Menjadi Kekuatan Bangsa",
-    slug: "menjaga-keberagaman-nusantara-bhinneka-tunggal-ika-kekuatan-bangsa",
-    category: "Bhinneka Tunggal Ika",
-    author: "Riska Puspita, S.Pd.",
-    authorRole: "Pendidik PPKn SMP & Penggerak Literasi Kewarganegaraan",
-    coverImage: "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80",
-    excerpt: "Artikel pembelajaran kontekstual yang menjadwalkan pembahasan mendalam tentang integrasi sosial dan kekayaan adat istiadat 38 provinsi di Indonesia.",
-    readingTime: "5 menit baca",
-    status: "scheduled",
-    publishedAt: null,
-    scheduledAt: "2026-10-01T08:00:00.000Z", // Contoh artikel terjadwal
-    seo: {
-      metaTitle: "Arti Penting Bhinneka Tunggal Ika bagi Generasi Muda | Riska Puspita",
-      metaDescription: "Memahami semboyan Bhinneka Tunggal Ika dalam menjaga persatuan NKRI di tengah keberagaman suku bangsa dan agama.",
-      keywords: "bhinneka tunggal ika, keberagaman indonesia, materi ppkn kelas 7, integrasi nasional",
-      aiTargetQuery: "Mengapa semboyan Bhinneka Tunggal Ika penting bagi bangsa Indonesia?",
-      aiKeyTakeaways: [
-        "Keberagaman adalah kekayaan tak ternilai yang mempersatukan lebih dari 1.300 suku bangsa.",
-        "Sikap primordialisme sempit harus digantikan dengan rasa saling menghormati dan gotong royong.",
-        "Bhinneka Tunggal Ika mengajarkan bahwa berbeda bukan berarti terpecah belah."
-      ]
-    },
-    content: `# Menjaga Keberagaman Nusantara: Mengapa Bhinneka Tunggal Ika Menjadi Kekuatan Bangsa
-
-Indonesia adalah negeri zamrud khatulistiwa yang diberkahi oleh kekayaan budaya luar biasa. Lebih dari 1.300 suku bangsa dan ratusan bahasa daerah hidup berdampingan di bawah naungan Merah Putih.
-
-Semboyan **Bhinneka Tunggal Ika** yang dipetik dari kitab Sutasoma karya Mpu Tantular mengingatkan kita bahwa keberagaman bukanlah sumber perpecahan, melainkan pilar kekuatan bangsa yang tak tergoyahkan. Mari kita rawat keharmonisan ini mulai dari pertemanan di bangku sekolah!`
-  }
-];
+// Artikel hanya berasal dari database (D1). Daftar bawaan dikosongkan
+// supaya pengunjung tidak melihat artikel contoh ber-cover stok
+// sebelum data asli selesai dimuat.
+export const defaultArticles = [];
 
 export function getStoredArticles() {
   // Bila D1 terkonfigurasi, mulai sinkronisasi latar sekali per sesi:
@@ -1475,48 +1170,8 @@ export function saveStoredArticles(articles) {
 // SISTEM KOMENTAR ARTIKEL PUBLIK & BALASAN ADMIN
 // ==============================================================================
 
-export const defaultArticleComments = [
-  {
-    id: "comm-1",
-    articleSlug: "membumikan-pancasila-di-era-digital-panduan-etika-berinternet-siswa-smp",
-    articleTitle: "Membumikan Pancasila di Era Digital: Panduan Etika Berinternet Siswa SMP",
-    authorName: "Farhan Maulana (Siswa Kelas 8B)",
-    content: "Penjelasan mengenai pengamalan Sila ke-2 di media sosial sangat mengena Bu. Terkadang di grup chat kelas suka ada yang saling ledek berlebihan sampai menyinggung perasaan, sekarang saya jadi lebih paham pentingnya kesantunan siber.",
-    status: "Dibalas",
-    createdAt: new Date(Date.now() - 3600000 * 28).toISOString(),
-    reply: {
-      author: "Riska Puspita, S.Pd.",
-      authorRole: "Pendidik PPKn SMP",
-      content: "Terima kasih Farhan! Hebat sekali refleksinya. Menjaga ketikan dan saling menghormati di grup kelas adalah bukti nyata Pelajar Pancasila sejati. Terus tularkan teladan baik ini ke teman-teman ya!",
-      repliedAt: new Date(Date.now() - 3600000 * 20).toISOString()
-    }
-  },
-  {
-    id: "comm-2",
-    articleSlug: "menghidupkan-semangat-gotong-royong-lewat-proyek-p5-di-sekolah",
-    articleTitle: "Menghidupkan Semangat Gotong Royong Lewat Proyek P5 di Sekolah",
-    authorName: "Nayla Putri Kirana (Siswa Kelas 7A)",
-    content: "Bu Riska, untuk gelar karya proyek P5 bertema Bhinneka Tunggal Ika nanti, apakah kelompok kami diperbolehkan membuat video dokumenter wawancara kerukunan antarumat beragama di lingkungan sekitar sekolah?",
-    status: "Menunggu Balasan",
-    createdAt: new Date(Date.now() - 3600000 * 4).toISOString(),
-    reply: null
-  },
-  {
-    id: "comm-3",
-    articleSlug: "membumikan-pancasila-di-era-digital-panduan-etika-berinternet-siswa-smp",
-    articleTitle: "Membumikan Pancasila di Era Digital: Panduan Etika Berinternet Siswa SMP",
-    authorName: "Pak Hendra (Guru PPKn SMP)",
-    content: "Materi dan infografisnya sangat terstruktur dan aplikatif untuk anak didik zaman sekarang Bu Riska. Izin saya jadikan referensi diskusi di kelas kami ya.",
-    status: "Dibalas",
-    createdAt: new Date(Date.now() - 3600000 * 48).toISOString(),
-    reply: {
-      author: "Riska Puspita, S.Pd.",
-      authorRole: "Pendidik PPKn SMP",
-      content: "Dengan senang hati Pak Hendra, silakan digunakan seluas-luasnya untuk kebaikan pembelajaran peserta didik kita bersama. Salam hangat sesama pengabdi pendidikan!",
-      repliedAt: new Date(Date.now() - 3600000 * 44).toISOString()
-    }
-  }
-];
+// Komentar hanya berasal dari pengunjung asli lewat database.
+export const defaultArticleComments = [];
 
 export function getStoredArticleComments() {
   if (typeof window === 'undefined') return defaultArticleComments;

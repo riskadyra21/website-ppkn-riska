@@ -219,7 +219,7 @@ export default function ArticleDetailPage() {
         "name": pageSettings.general?.siteName || "Ruang PPKn Interaktif",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=300&q=80"
+          "url": "https://www.buriska.my.id/foto-profil.jpg"
         }
       },
       "keywords": article.seo?.keywords || "PPKn, Pendidikan Kewarganegaraan, Kurikulum Merdeka",
@@ -443,7 +443,7 @@ export default function ArticleDetailPage() {
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
-                  {teacher.bio || "Pendidik mata pelajaran Pendidikan Pancasila dan Kewarganegaraan jenjang SMP yang berdedikasi menciptakan media belajar inovatif dan menumbuhkan karakter Pelajar Pancasila di era digital."}
+                  {teacher.bio || "Guru Pendidikan Pancasila di SMP Negeri 4 Cikarang Utara, Kabupaten Bekasi. Mengajar pakai game buatan sendiri dan menulis artikel pembelajaran berbasis sumber resmi."}
                 </p>
 
                 <div className="pt-2 flex items-center justify-center sm:justify-start gap-4">

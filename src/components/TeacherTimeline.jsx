@@ -44,10 +44,10 @@ export default function TeacherTimeline() {
             <span>Mengenal Lebih Dekat</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Perjalanan & Dedikasi Guru Bu Riska
+            Perjalanan Saya Jadi Guru
           </h2>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Menelusuri jejak dedikasi dari bangku kuliah pendidikan keguruan hingga menciptakan inovasi media belajar digital kewarganegaraan untuk generasi muda Indonesia.
+            Dari kuliah di UPI, mengajar di tiga sekolah, sampai sekarang jadi fasilitator dan pengurus MGMP di Kabupaten Bekasi.
           </p>
         </div>
 
@@ -167,7 +167,7 @@ export default function TeacherTimeline() {
                   </div>
                   <div>
                     <p className="text-xs font-bold text-slate-200">
-                      Komitmen Bu Riska untuk Siswa:
+                      Prinsip saya di kelas:
                     </p>
                     <p className="text-xs text-slate-400 mt-0.5 leading-normal">
                       {profile.motto || "Menjadikan setiap butir nilai kewarganegaraan sebagai teladan praktis di lingkungan sekolah dan keluarga."}

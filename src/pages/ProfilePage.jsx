@@ -52,7 +52,7 @@ export default function ProfilePage() {
             <div className="md:col-span-8 space-y-4">
               <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-400/20 text-gold-300 text-xs font-bold border border-gold-400/30">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>Profil Pendidik Profesional</span>
+                <span>Profil Guru</span>
               </div>
               <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white leading-tight">
                 {teacherProfile.name}
@@ -114,14 +114,14 @@ export default function ProfilePage() {
               <span>Prinsip Pembelajaran</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-              Pendidikan Kewarganegaraan yang Menumbuhkan Jiwa
+              Belajar Sambil Bermain, Tetap Serius Paham
             </h3>
             <div className="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed font-medium">
               <p>
-                Mata pelajaran PPKn bukan daftar hafalan pasal hukum yang kering. Bersama Bu Riska, siswa diajak menganalisis bagaimana hak dan kewajiban bekerja dalam kehidupan keluarga, pertemanan di sekolah, dan tanggung jawab berbangsa.
+                Pendidikan Pancasila sering dianggap hafalan. Di kelas saya, murid belajar lewat game kartu dan board game: mereka berebut menjawab, berdiskusi, dan membela pendapatnya dengan alasan.
               </p>
               <p>
-                Melalui Proyek Penguatan Profil Pelajar Pancasila (P5), kami melatih kepemimpinan siswa melalui simulasi pemilu sekolah langsung yang jujur dan adil serta aksi nyata cinta keragaman adat nusantara.
+                Saya juga penanggung jawab literasi sekolah dan fasilitator Pembelajaran Mendalam Kabupaten Bekasi — jadi cara mengajar yang membuat murid aktif adalah hal yang terus saya pelajari dan bagikan ke guru lain.
               </p>
             </div>
 
@@ -131,7 +131,7 @@ export default function ProfilePage() {
                 className="inline-flex items-center gap-2 text-xs font-bold text-patriot-600 hover:text-patriot-700"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>Ingin berkonsultasi seputar tugas? Hubungi Bu Riska</span>
+                <span>Ada pertanyaan? Hubungi saya</span>
               </Link>
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function ProfilePage() {
           <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-soft space-y-5">
             <div className="flex items-center gap-2 text-gold-700 font-black text-xs uppercase tracking-wider">
               <Award className="w-4 h-4" />
-              <span>Kredensial Profesional</span>
+              <span>Peran Saat Ini</span>
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-slate-900">
               Peran & Rekam Prestasi
