@@ -12,13 +12,21 @@ import {
   Bot, 
   ChevronRight, 
   MessageCircle, 
-  Instagram,
   Award,
   ShieldCheck,
   CheckCircle2
 } from 'lucide-react';
 import { getStoredArticles, getStoredProfile, getStoredPageSettings } from '../data/ppknData';
 import ArticleCommentsSection from '../components/ArticleCommentsSection';
+
+// Clean SVG component for Instagram brand channel
+const InstagramIcon = ({ className }) => (
+  <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+  </svg>
+);
 
 // Markdown simple parser helper untuk render semantic HTML
 function renderMarkdownContent(content) {
@@ -460,7 +468,7 @@ export default function ArticleDetailPage() {
                     rel="noreferrer"
                     className="text-xs font-bold text-pink-600 hover:text-pink-800 transition-colors flex items-center gap-1"
                   >
-                    <Instagram className="w-3.5 h-3.5" />
+                    <InstagramIcon className="w-3.5 h-3.5" />
                     <span>Kenalan lebih dekat di Instagram @buriskapkn</span>
                   </a>
                 </div>
