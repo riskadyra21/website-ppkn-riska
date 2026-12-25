@@ -73,7 +73,7 @@ export default function AdminLogin() {
             Admin Panel Ruang PPKn
           </h2>
           <p className="text-xs sm:text-sm text-slate-400">
-            Masuk untuk mengelola bank soal, kuis, leaderboard & portofolio Bu Riska
+            Masuk untuk mengelola artikel, bank soal, produk & portofolio Bu Riska
           </p>
         </div>
 
