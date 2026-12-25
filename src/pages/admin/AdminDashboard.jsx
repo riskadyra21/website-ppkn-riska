@@ -355,7 +355,6 @@ export default function AdminDashboard() {
           {activeTab === 'overview' && (
             <OverviewTab
               questions={downloadItems}
-              leaderboard={digitalProducts}
               consultations={consultations}
               portfolio={portfolio}
               comments={comments}
