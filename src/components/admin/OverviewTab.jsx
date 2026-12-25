@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { 
   BookOpen, 
-  Trophy, 
   MessageSquare, 
   Award, 
   TrendingUp, 
@@ -24,7 +23,6 @@ import { pingSupabase, getSupabasePingStatus } from '../../lib/supabasePing';
 
 export default function OverviewTab({ 
   questions, 
-  leaderboard, 
   consultations, 
   portfolio,
   comments = [],
@@ -98,16 +96,16 @@ export default function OverviewTab({
             Pusat Kendali Ruang PPKn Interaktif
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
-            Pantau statistik kuis siswa, perbarui bank soal Kurikulum Merdeka, dan tanggapi pertanyaan siswa langsung dari dasbor ini.
+            Perbarui artikel dan bank soal, dan tanggapi pertanyaan siswa langsung dari dasbor ini.
           </p>
         </div>
 
         <div className="flex items-center gap-3 shrink-0">
           <button
-            onClick={() => onNavigateTab('questions')}
+            onClick={() => onNavigateTab('bank_soal_downloads')}
             className="px-4 py-2.5 rounded-xl bg-gold-400 hover:bg-gold-500 text-slate-950 font-bold text-xs shadow-soft transition-all"
           >
-            + Tambah Soal Baru
+            Kelola Bank Soal
           </button>
           <button
             onClick={() => onNavigateTab('inquiries')}
@@ -281,11 +279,11 @@ export default function OverviewTab({
         </div>
       )}
 
-      {/* 4 Metrics Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+      {/* 3 Metrics Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         {/* Metric 1 */}
         <div 
-          onClick={() => onNavigateTab('questions')}
+          onClick={() => onNavigateTab('bank_soal_downloads')}
           className="bg-white p-5 sm:p-6 rounded-3xl border border-slate-200/90 shadow-soft hover:shadow-soft-lg hover:-translate-y-0.5 transition-all cursor-pointer group"
         >
           <div className="flex items-center justify-between mb-3">
@@ -296,21 +294,6 @@ export default function OverviewTab({
           </div>
           <p className="text-2xl sm:text-3xl font-black text-slate-900">{questions.length}</p>
           <p className="text-xs text-slate-500 mt-1">Kelas 7, 8, & 9 Terdaftar</p>
-        </div>
-
-        {/* Metric 2 */}
-        <div 
-          onClick={() => onNavigateTab('leaderboard')}
-          className="bg-white p-5 sm:p-6 rounded-3xl border border-slate-200/90 shadow-soft hover:shadow-soft-lg hover:-translate-y-0.5 transition-all cursor-pointer group"
-        >
-          <div className="flex items-center justify-between mb-3">
-            <span className="text-xs font-bold text-slate-500">Peringkat Siswa</span>
-            <div className="w-10 h-10 rounded-2xl bg-gold-50 text-gold-600 flex items-center justify-center group-hover:scale-110 transition-transform">
-              <Trophy className="w-5 h-5" />
-            </div>
-          </div>
-          <p className="text-2xl sm:text-3xl font-black text-slate-900">{leaderboard.length}</p>
-          <p className="text-xs text-slate-500 mt-1">Siswa Terdata di Leaderboard</p>
         </div>
 
         {/* Metric 3 */}
@@ -351,51 +334,11 @@ export default function OverviewTab({
         </div>
       </div>
 
-      {/* Two Column Feed: Leaderboard Top & Inquiries Preview */}
+      {/* Inquiries Preview */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         
-        {/* Left: Top Students in Quiz */}
-        <div className="lg:col-span-6 bg-white rounded-3xl p-6 border border-slate-200/90 shadow-soft space-y-4">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-            <div className="flex items-center gap-2">
-              <Trophy className="w-4 h-4 text-gold-500" />
-              <h3 className="font-extrabold text-base text-slate-900">Top Skor Kuis Siswa</h3>
-            </div>
-            <button
-              onClick={() => onNavigateTab('leaderboard')}
-              className="text-xs font-bold text-patriot-600 hover:text-patriot-700 flex items-center gap-1"
-            >
-              <span>Kelola</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </button>
-          </div>
-
-          <div className="space-y-2.5">
-            {leaderboard.slice(0, 5).map((item, idx) => (
-              <div 
-                key={idx} 
-                className="p-3 rounded-2xl bg-slate-50/80 border border-slate-100 flex items-center justify-between"
-              >
-                <div className="flex items-center gap-3">
-                  <span className="w-7 h-7 rounded-xl bg-slate-200 text-slate-800 text-xs font-black flex items-center justify-center">
-                    {idx + 1}
-                  </span>
-                  <div>
-                    <p className="text-xs sm:text-sm font-bold text-slate-900">{item.name}</p>
-                    <p className="text-[11px] text-slate-500">{item.grade} • {item.school}</p>
-                  </div>
-                </div>
-                <div className="text-right">
-                  <span className="text-xs font-black text-patriot-700">{item.score} Poin</span>
-                  <p className="text-[10px] text-slate-400 font-semibold">{item.badge}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
         {/* Right: Recent Inquiries */}
-        <div className="lg:col-span-6 bg-white rounded-3xl p-6 border border-slate-200/90 shadow-soft space-y-4">
+        <div className="lg:col-span-12 bg-white rounded-3xl p-6 border border-slate-200/90 shadow-soft space-y-4">
           <div className="flex items-center justify-between pb-3 border-b border-slate-100">
             <div className="flex items-center gap-2">
               <MessageSquare className="w-4 h-4 text-purple-600" />
