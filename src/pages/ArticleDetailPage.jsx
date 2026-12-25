@@ -12,6 +12,7 @@ import {
   Bot, 
   ChevronRight, 
   MessageCircle, 
+  Instagram,
   Award,
   ShieldCheck,
   CheckCircle2
@@ -452,6 +453,16 @@ export default function ArticleDetailPage() {
                     <MessageCircle className="w-3.5 h-3.5" />
                     <span>Konsultasi dengan Bu Riska</span>
                   </Link>
+
+                  <a
+                    href="https://www.instagram.com/buriskapkn"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs font-bold text-pink-600 hover:text-pink-800 transition-colors flex items-center gap-1"
+                  >
+                    <Instagram className="w-3.5 h-3.5" />
+                    <span>Kenalan lebih dekat di Instagram @buriskapkn</span>
+                  </a>
                 </div>
               </div>
             </div>
